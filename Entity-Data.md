@@ -32,10 +32,17 @@ All options aren't forced to be constants but may be expressions instead - [func
 | `custom-name-visible` | Boolean |
 | `gravity` | Boolean |
 | `silent` | Boolean |
+| `no-physics` | Boolean |
+| `persistent` | Boolean |
+| `invulnerable` | Boolean |
+| `visual-fire` | `true`, `false`, or `not_set` |
+| `fire-ticks` | Integer |
+| `freeze-ticks` | Integer |
 | `velocity` | [Vector](Other-Data-Types#vector) |
 | `yaw` | [Angle](Other-Data-Types#angle), `~0` by default. |
 | `pitch` | [Angle](Other-Data-Types#angle), `~0` by default. |
 | `scoreboard-tags` | List of [string expressions](Expression#string) |
+| `passengers` | List of [[Entity Data]] |
 | `delayed-entity-data` | [Delayed Modification](#delayed-modification) List |
 
 
@@ -119,6 +126,8 @@ Note that [Display Entities](#display-entities) are documented separately.
 | Option | Description |
 |--------|-------------|
 | `ai` | Boolean |
+| `can-pickup-items` | Boolean |
+| `max-health` | Double |
 | `potion-effects` | [[Potion Effect List]] |
 | `equipment` | [Equipment Config](#equipment-config) |
 
@@ -144,7 +153,10 @@ Items defined in the [ItemStack](#itemstack-option) format:
 
 | Option | Description |
 |--------|-------------|
+| `aware` | Boolean |
 | `equipment` | Config section containing either of the [drop-chance options](#drop-chance-options) for the respective equipment slots or `body` [[Magic Item String]] option. |
+| `mob-goals` | Config section containing [[Mob Goals]] configuration. Note that through Entity Data, the following options support expressions too: `remove-types`, `remove-vanilla`, `remove`. |
+
 
 ## Drop-Chance Options:
 
@@ -205,6 +217,19 @@ Items defined in the [ItemStack](#itemstack-option) format:
 
 
 
+<!-- Frictional -->
+<details>
+<summary><h3>
+  <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/io/papermc/paper/entity/class-use/Frictional.html">Frictional</a></h3>
+</h3></summary>
+
+| Option | Description |
+|:-------|:------------|
+| `friction-state` | `true`, `false`, or `not_set` |
+</details>
+
+
+
 <!-- Nameable -->
 <details>
 <summary><h3>
@@ -224,13 +249,15 @@ Items defined in the [ItemStack](#itemstack-option) format:
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Tameable.html">Tameable</a></h3>
 </h3></summary>
 
-| Option | Description | Default |
-|--------|-------------|---------|
-| `tamed` | Boolean | `false` |
+| Option | Description |
+|:-------|:------------|
+| `tamed` | Boolean |
+| `tamed-owner` | Boolean option which sets the entity as `tamed` and sets the [Recipient](Expression#recipient) as the tamer. |
 </details>
 
 
 
+<!-- Copper Golem -->
 <!-- Chested "Horse" -->
 <details>
 <summary><h3>
@@ -276,7 +303,7 @@ Horses have this too, but in their own section.
 
 | Option | Description |
 |--------|-------------|
-| `material` or `dropped-item` | [ItemStack](#itemstack-option) |
+| `dropped-item` or `material` | [ItemStack](#itemstack-option) |
 | `will-age` | Boolean |
 | `pickup-delay` | Integer |
 | `can-mob-pickup` | Boolean |
@@ -316,11 +343,53 @@ Horses have this too, but in their own section.
 
 
 <details>
+<summary><h3><code>copper_golem</code></h3></summary>
+
+## `copper-golem` section:
+
+| Option | Description |
+|:-------|:------------|
+| `weathering-state` | [WeatheringCopperState](https://jasperlorelai.eu/paperdocs/-/io/papermc/paper/world/WeatheringCopperState.html) |
+| `oxidizing` | Can be:</br>- `unset` - oxidation happens naturally</br>- `waxed` - oxidation is disabled</br>- **Long** number of ticks until the next weathering state |
+</details>
+
+
+
+<details>
 <summary><h3><code>creeper</code></h3></summary>
 
 | Option | Description | Default |
 |--------|-------------|---------|
 | `powered` | Boolean | `false` |
+</details>
+
+
+
+<details>
+<summary><h3><code>mannequin</code></h3></summary>
+
+## `mannequin` section:
+
+| Option | Description | Type |
+|:-------|:------------|:----:|
+| `immovable` |  | Boolean |
+| `description` | Defaults to `null` instead of the vanilla "NPC" text (`</lang:entity.minecraft.mannequin.label>` component) to avoid nameplate shifting when `custom-name` is used and visible. | [Rich Text](Expression#rich-text) |
+| `main-hand` |  | [MainHand](https://jasperlorelai.eu/paperdocs/-/org/bukkit/inventory/MainHand.html) |
+| `skin-parts` |  Config section with boolean toggles for `cape`, `jacket`, `left-sleeve`, `right-sleeve`, `left-pants`, `right-pants`, and `hats`. | Config section |
+| `profile` |  | [Profile](#mannequin-profile) config section |
+
+
+### `mannequin` profile:
+
+If the texture fields are used, they will override the profile fields. Otherwise, `name` or `uuid` will be used to resolve the Player profile from Mojang servers. If no profile is resolved, a random default skin will be used.
+
+| Option | Description | Type |
+|:-------|:------------|:----:|
+| `name` |  | String |
+| `uuid` |  | UUID formatted String |
+| `body`, `cape`, or `elytra` | Path to a `textures` folder in a resourcepack. | [Namespaced Key](https://minecraft.wiki/w/Resource_location) |
+| `model` |  | [SkinModel](https://jasperlorelai.eu/paperdocs/-/org/bukkit/profile/PlayerTextures.SkinModel.html) |
+
 </details>
 
 

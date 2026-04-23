@@ -65,7 +65,7 @@
 * [`CraftSpell`](CraftSpell)
 * [`DowseSpell`](DowseSpell)
 * [`EnchantSpell`](EnchantSpell)
-* [`EnderChestSpell`](EnderChestSpell)
+* [`EnderChestSpell`](EnderchestSpell)
 * [`FlightPathSpell`](FlightPathSpell)
 * [`FoodSpell`](FoodSpell)
 * [`ForcepushSpell`](ForcepushSpell)
@@ -109,6 +109,7 @@
 ## Internal:
 
 * [`AgeSpell`](AgeSpell)
+* [`ApplyEntityDataSpell`](ApplyEntityDataSpell)
 * [`AreaEffectSpell`](AreaEffectSpell)
 * [`AreaScanSpell`](AreaScanSpell)
 * [`BlinkSpell`](BlinkSpell)
@@ -133,6 +134,7 @@
 * [`DotSpell`](DotSpell)
 * [`DrainlifeSpell`](DrainlifeSpell)
 * [`EntityEditSpell`](EntityEditSpell)
+* [`EntityRemoveSpell`](EntityRemoveSpell)
 * [`EntitySilenceSpell`](EntitySilenceSpell)
 * [`EntombSpell`](EntombSpell)
 * [`ExplodeSpell`](ExplodeSpell)

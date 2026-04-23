@@ -19,6 +19,7 @@ You must specify an `armorstand` configuration section holding [[Entity Data]], 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
 | `gravity` |  | Boolean | `false` |
+| `disable-slots` | **Since 4.0 Beta 19** | Boolean | `true` |
 | `head` |  | [[Magic Item String]] |  |
 | `mainhand` |  | [[Magic Item String]] |  |
 | `offhand` |  | [[Magic Item String]] |  |
