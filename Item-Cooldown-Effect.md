@@ -8,7 +8,7 @@ effect: itemcooldown
 
 # Description:
 
-Displays item cooldown (like the ender pearl cooldown).
+Displays the vanilla item cooldown (like the ender pearl cooldown).
 
 
 
@@ -19,4 +19,5 @@ Displays item cooldown (like the ender pearl cooldown).
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
 | `duration` | In server ticks. | Integer | `20` |
-| `item` |  | [Material type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html) | `"stone"` |
+| `key` | Namespaced key referring to all items with the cooldown group of the same key. This option takes precedence over `item`. | [Namespaced Key](https://minecraft.wiki/w/Resource_location) |  |
+| `item` |  | **Before 4.0 Beta 19:**</br>[Material type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html)</br></br>**Since 4.0 Beta 19:**</br>[[Magic Item String]] | `"stone"` |

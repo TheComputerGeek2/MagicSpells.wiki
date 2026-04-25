@@ -1,11 +1,11 @@
 > [!NOTE]
-> `4.0 Beta 19` has been tested on `1.21.10` and `1.21.11`.
+> `4.0 Beta 19` has been tested on `26.1.2`.
 
 <!--
   Please don't use relative links to the wiki page, as this ensures the markdown is valid in Releases.
 
   Commits since last build: https://github.com/TheComputerGeek2/MagicSpells/compare/4.0-Beta-18...main
-  Commits since last edit: https://github.com/TheComputerGeek2/MagicSpells/compare/f9f6212...main
+  Commits since last edit: https://github.com/TheComputerGeek2/MagicSpells/compare/cfbe0db...main
 -->
 
 
@@ -28,6 +28,10 @@
 - `/ms cast at` - now supports the tilde (`~`) and caret (`^`) notation for coordinates, `--power` flag, as well as `[spellArgs]`.
 - In `mana.yml` the options `default-prefix`, `default-color-full`, and `default-color-empty` (and rank's `prefix`, `color-full`, and `color-empty`) have been replaced in favour of `default-bar-format` (and rank's `bar-format`) as [Formatted Text](https://github.com/TheComputerGeek2/MagicSpells/wiki/Expression#formatted-text).
 - Added `text-format` to `general.yml` as a replacement for `text-color`.
+- The `default` parameter in the `%arg:<index>:<default>%` placeholder is now optional (evaluates into an empty string).
+- The `item` option in `itemcooldown` now supports **Magic Item String**.
+- Spell files (files named `spell*.yml`) can now recursively be stored in spell folders (named `spells*`), not just on the first level - applies to spell folders too.
+
 
 
 ### Additions:
@@ -38,9 +42,7 @@
         - `no-physics`, `persistent`, and `invulnerable` - Boolean
         - `fire-ticks` and `freeze-ticks` - Integer
         - `visual-fire` - `true`, `false`, or `not_set`.
-        <!--
-        - `scoreboard-tags` - Aside from a list of strings of tags to add, you can now specify a list of configuration sections with `operation` (default `add`, `remove`, and `clear`), and `tag` string option to `add` or `remove`.
-        -->
+        - `scoreboard-tags` - Aside from a list of strings of tags to add, you can instead now use it as a configuration sections with a `clear` boolean flag, or with a `add`/`remove` list of tags to modify.
         - `passengers` - List of [Entity Data](https://github.com/TheComputerGeek2/MagicSpells/wiki/Entity-Data)
     - [Living Entity](https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/LivingEntity.html):
         - `can-pickup-items` - Boolean
@@ -118,3 +120,13 @@
     -->
 - Added `.targeted.ApplyEntityDataSpell` with `entity` Entity Data to apply to the targeted entity.
 - Added `.targeted.EntityRemoveSpell`, which removes non-player entity targets from the world without the death animation.
+- Added `levitating` and `levitated` modifier conditions.
+- Added `key` (namespaced key) option to `itemcooldown`, referring to all items with the cooldown group with that key. This option takes precedence over `item`.
+
+
+
+## Fixes:
+
+- Fixed an issue with `ImbueSpell` failing to accept items without any item components.
+- Fixed an issue with `LevitateSpell` not toggling off active levitation when cast as a sub-spell.
+- Fixed issue [#1070](https://github.com/TheComputerGeek2/MagicSpells/issues/1070) where the `meta_absorption` meta variable did not update the `max_absorption` attribute introduced in `1.20.2` before setting absorption, causing the value to be clamped down to the existing max absorption, which is `0` by default.

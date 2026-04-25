@@ -117,6 +117,8 @@ Some conditions do not have a dualistic sibling (e.g. night and day), an inverte
 - [`leaping`](Condition-Leaping)
 - [`leashed`](Condition-Leashed)
 - [`level`](Condition-Level)
+- [`levitated`](Condition-Levitated)
+- [`levitating`](Condition-Levitating)
 - [`lightlevel`](Condition-Light-Level)
 - [`lineofsight`](Condition-Line-Of-Sight)
 - [`lookingatblock`](Condition-Looking-At-Block)

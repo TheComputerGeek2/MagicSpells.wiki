@@ -17,12 +17,12 @@ Here's a list of MS placeholders:
 - You cannot put MS placeholders inside each other (e.g. `%var:%arg:1:0%:0%`). One must end before another is specified. You can however put PAPI's inner placeholders inside each other (e.g. `%a_{b_{c}}%`). [MS has a PAPI Expansion](https://github.com/JasperLorelai/Expansion-MagicSpells) with which you can do something like: `str-cast-self: %papi:ms_cooldown_now_{ms_selectedspell},0% seconds left`
 
 | Format | Description |
-|--------|-------------|
+|:-------|:------------|
 | `%var:<varName>:[precision]%` | Return the [recipient](#recipient)'s variable value. `precision` defines decimal places. |
 | `%castervar:<varName>:[precision]%` | Same as above, but for the caster. |
 | `%targetvar:<varName>:[precision]%` | Same as above, but for the target. |
 | `%playervar:<player>:<varName>:[precision]%` | `player` can be the username of a player. |
-| `%arg:<index>:<default>%` | Returns the spell's cast argument value. `index` starts at 1. Spell arguments are passed from subspell to subspell, created either with the cast command (e.g. `/c spellName arg1 arg2 ...`) or (**since 4.0 Beta 13**) with the [`args` sub-spell cast argument](Cast-arguments#args). |
+| `%arg:<index>:<default>%`</br></br>The `default` parameter is</br>optional **since 4.0 Beta 19**. | Returns the spell's cast argument value. `index` starts at 1. Spell arguments are passed from subspell to subspell, created either with the cast command (e.g. `/c spellName arg1 arg2 ...`) or (**since 4.0 Beta 13**) with the [`args` sub-spell cast argument](Cast-arguments#args). |
 | `%papi:<placeholder>%` | **Since 4.0 Beta 13.** For [PlaceholderAPI](https://wiki.placeholderapi.com/) placeholders ([list](https://wiki.placeholderapi.com/users/placeholder-list/minecraft/)). Returns the placeholder's value parsed against the [recipient](#recipient). Supports inner PAPI placeholders with `{}` (e.g. `%papi:animations_<appear>{player_name}</appear>%`). |
 | `%casterpapi:<placeholder>%` | **Since 4.0 Beta 13.** Same as above, but for the caster. |
 | `%targetpapi:<placeholder>%` | **Since 4.0 Beta 13.** Same as above, but for the target. |

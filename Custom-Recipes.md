@@ -69,7 +69,6 @@ ingredients:
 
 | Option | Description | Type | Default |
 |:------:|:------------|:----:|:-------:|
-| `group` | An optional text identifier that can be used to group recipes in the Recipe Book under one entry. | String |  |
 | `auto-discover` | Recipes marked as `true` will be discovered by any online player. | Boolean | `true` |
 | `ingredient` |  | [Recipe Choice](#recipe-choice) |  |
 

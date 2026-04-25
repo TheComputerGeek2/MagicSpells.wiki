@@ -4,7 +4,9 @@ The section covers all base (general) spell options. For individual spell option
 
 # Configuration Files:
 
-You can configure spells in spell configuration files. A spell file is any file in the `MagicSpells` plugin folder which has a name that starts with `spell` and ends with `.yml` (A [[YAML\|YAML Guide]] file, like `spells-regular.yml`). You can also put spell files in any folder in the `MagicSpells` folder which has a name that starts with `spells` (e.g. `spellsFireMagic`). Subfolders aren't supported.
+You can configure spells in spell configuration files. A spell file is any file in the `MagicSpells` plugin folder which has a name that starts with `spell` and ends with `.yml` (A [[YAML\|YAML Guide]] file, like `spells-regular.yml`).
+
+You can also put spell files in any folder in the `MagicSpells` folder which has a name that starts with `spells` (e.g. `spellsFireMagic`). Subfolders are supported **since 4.0 Beta 19**.
 
 
 ## Mini Spell Files:

@@ -4,7 +4,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 
 
-# Other versions:
+# Other Versions:
 
 > [!IMPORTANT]
 > This page shows the current configuration for the `4.0 Beta 19` version.
@@ -19,7 +19,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 
 
-# Mutual Configuration:
+# Base Entity:
 
 All options aren't forced to be constants but may be expressions instead - [functions](Expression#function) for numeric [string](Expression#string) for other types that should be evaluated into the appropriate type.
 
@@ -41,7 +41,7 @@ All options aren't forced to be constants but may be expressions instead - [func
 | `velocity` | [Vector](Other-Data-Types#vector) |
 | `yaw` | [Angle](Other-Data-Types#angle), `~0` by default. |
 | `pitch` | [Angle](Other-Data-Types#angle), `~0` by default. |
-| `scoreboard-tags` | List of [string expressions](Expression#string) |
+| `scoreboard-tags` | Can be a list of [string expressions](Expression#string) of tags to add. Alternatively, it can be a configuration section with a `clear` boolean flag, and `add`/`remove` lists of [string expression](Expression#string) tags to modify the entity with. |
 | `passengers` | List of [[Entity Data]] |
 | `delayed-entity-data` | [Delayed Modification](#delayed-modification) List |
 

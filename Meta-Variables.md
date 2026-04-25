@@ -33,7 +33,7 @@
 | `meta_last_damage` | `true` |
 | `meta_sleep_ticks` | `false` |
 | `meta_altitude` | `false` |
-| `meta_absorption` | `true` |
+| `meta_absorption`<sup>[\[1\]](#absorption-attribute)</sup> | `true` |
 | `meta_timestamp_days` | `false` |
 | `meta_timestamp_hours` | `false` |
 | `meta_timestamp_minutes` | `false` |
@@ -42,6 +42,12 @@
 | `meta_mana` | `true` |
 | `meta_max_mana` | `true` |
 | `meta_mana_regen` | `true` |
+
+
+### Absorption Attribute:
+
+**Before 4.0 Beta 19**, `meta_absorption` variable did not update the `max_absorption` attribute introduced in `1.20.2` before setting absorption, causing the value to be clamped down to the existing max absorption, which is `0` by default.
+
 
 
 ## New Meta Variables:
@@ -73,7 +79,11 @@
 
 # Attribute Meta Variables:
 
-There are two types per listed attribute: a modifiable type referring to the base attribute value before modifiers are applied and following the format `meta_attribute_<attributeName>_base`; and an unmodifiable type following the format `meta_attribute_<attributeName>`, which only returns the value of the attribute after all modifiers are applied. In either case `<attributeName>` should be the lowercase attribute name, with `.` separators replaced with `_` (e.g. `generic.armor_toughness` -> `generic_armor_toughness` -> `meta_attribute_generic_armor_toughness(_base)`). Find attribute names and their min and max values [here](https://minecraft.wiki/w/Attribute#Attributes).
+There are two types per listed attribute:
+- a modifiable type referring to the base attribute value before modifiers are applied and following the format `meta_attribute_<attributeName>_base`
+- an unmodifiable type following the format `meta_attribute_<attributeName>`, which only returns the value of the attribute after all modifiers are applied.
+ 
+In either case `<attributeName>` should be the lowercase attribute name, with `.` separators replaced with `_` (e.g. `generic.armor_toughness` -> `generic_armor_toughness` -> `meta_attribute_generic_armor_toughness(_base)`). Find attribute names and their min and max values [here](https://minecraft.wiki/w/Attribute#Attributes).
 
 
 ## Since 4.0 Beta 14:
