@@ -62,17 +62,17 @@ Fires a projectile that aims to hit a target with spells. You can configure it t
 | `spell-interval` | Used with the `hit-air-during` option, casts the `spell-on-tick` on each `spell-interval`. Note that one interval of this runs every `tick-interval * spell-interval` ticks. | Integer | `20` | `true` |
 | `intermediate-effects` | How often to play the particle effects between travelled locations | Integer | `0` | `true` |
 | `special-effect-interval` | How often to play the particle effects. Note that one interval of this runs every `tick-interval * special-effect-interval` ticks. | Integer | `1` | `true` |
-| `max-distance` | The maximum distance this particle is allowed to travel away from the start location. | Double | `15` | `true` |
+| `max-distance` | The maximum distance this projectile is allowed to be from the start location, regardless of how far it travels within this range. | Double | `15` | `true` |
 | `max-duration` | The maximum duration this projectile is allowed to exist. | Double | `0` | `true` |
 | `tick-spell-limit` | How many times can the `spell-on-tick` be casted? Works only if the value is more than 0 | Integer | `0` | `true` |
-| `intermediate-hitboxes` | How often to check hitboxes between travelled locations. **Since 4.0 Beta 14** this also checks ground collisions. | Integer | `0` | `true` |
-| `max-entities-hit` | Defines how many targets the projectile can hit before it stops. Note that `stop-on-hit-entity` takes prioprity, and overwrites this to `1`. | Integer | `0` | `true` |
+| `intermediate-hitboxes` | How often to check hitboxes between travelled locations. **Since 4.0 Beta 14**, this also checks ground collisions. | Integer | `0` | `true` |
+| `max-entities-hit` | Defines how many targets the projectile can hit before it stops. Note that `stop-on-hit-entity` takes priority and overwrites this to `1`. | Integer | `0` | `true` |
 | `hit-radius` | How far from the center of the projectile to look for entities to hit. | Float | `1.5` | `true` |
 | `vertical-hit-radius` | How far vertically from the center of the particle to look for entities to hit. | Float | `1.5` | `true` |
 | `ground-hit-radius` | How far from the center of the particle to look for ground blocks. | Float | `0` | `true` |
 | `ground-vertical-hit-radius` | How far vertically from the center of the particle to look for ground blocks. | Float | `0` | `true` |
 | `ground-materials` | A list of [block materials](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html), defined ground blocks for the projectile. | String List | Pathable blocks | `false` |
-| `disallowed-ground-materials` | The ground [blocks](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html) the projectile should ignore. You can use this to override some blocks in the default path-able list. | String List |  | `false` |
+| `disallowed-ground-materials` | The ground [blocks](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html) the projectile should ignore. You can use this to override some blocks in the default pathable list. | String List |  | `false` |
 | `hug-surface` | Whether this projectile should hug the surface rather than follow an arc. If this is true, the `projectile-gravity` will be ignored. | Boolean | `false` | `true` |
 | `height-from-surface` | If `hug-surface` is true, this controls how high off the ground the projectile is. | Float | `0.6` | `true` |
 | `max-height-check` | **Since 4.0 Beta 13.** Checks how far above the projectile can be when `hug-surface` is set to true. This option does the check as the projectile travels. | Integer | `10` | `true` |
@@ -94,7 +94,7 @@ Fires a projectile that aims to hit a target with spells. You can configure it t
 | `hit-self` | Whether the projectile should hit the caster. | Boolean | `false` | `false` |
 | `hit-players` | Whether the projectile should hit players. | Boolean | `false` | `false` |
 | `hit-non-players` | Whether the projectile should hit non-players. | Boolean | `true` | `false` |
-| `projectile-modifiers` | [[Modifiers]] for the projectile, if the modifier check won't pass, the projectile will stop flying. | String List |  | `false` |
+| `projectile-modifiers` | [[Modifiers]] for the projectile. If the modifier check doesn't pass, the projectile will stop flying. | String List |  | `false` |
 | `interactions` | Interactions define what happens when this projectile collides with another. | [[Projectile Interaction]] List |  | `false` |
 | `can-target` | [A general spell option that overrides the `hit-...` options.](Spell-Configuration#targeting-options) |  |  |  |
 | `spell` | The default [sub-spell](Spell-chaining#sub-spells) to cast on hit. It must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. | String |  | `false` |
