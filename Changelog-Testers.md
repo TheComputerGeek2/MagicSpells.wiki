@@ -5,7 +5,7 @@
   Please don't use relative links to the wiki page, as this ensures the markdown is valid in Releases.
 
   Commits since last build: https://github.com/TheComputerGeek2/MagicSpells/compare/4.0-Beta-18...main
-  Commits since last edit: https://github.com/TheComputerGeek2/MagicSpells/compare/cfbe0db...main
+  Commits since last edit: https://github.com/TheComputerGeek2/MagicSpells/compare/af42d81...main
 -->
 
 
@@ -42,6 +42,8 @@
         - `no-physics`, `persistent`, and `invulnerable` - Boolean
         - `fire-ticks` and `freeze-ticks` - Integer
         - `visual-fire` - `true`, `false`, or `not_set`.
+        - `pose` - [Pose](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Pose.html)
+        - `pose-fixed` - Boolean,`false` by default
         - `scoreboard-tags` - Aside from a list of strings of tags to add, you can instead now use it as a configuration sections with a `clear` boolean flag, or with a `add`/`remove` list of tags to modify.
         - `passengers` - List of [Entity Data](https://github.com/TheComputerGeek2/MagicSpells/wiki/Entity-Data)
     - [Living Entity](https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/LivingEntity.html):
@@ -55,37 +57,47 @@
             - `remove-vanilla` - List of [VanillaGoal](https://jasperlorelai.eu/paperdocs/-/com/destroystokyo/paper/entity/ai/VanillaGoal.html)
             - `remove` - List of [Namespaced Keys](https://minecraft.wiki/w/Resource_location)
             - `add` - List of Mob Goal configurations
+    - [AbstractSkeleton](https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/AbstractSkeleton.html):
+        - `skeleton` section:
+            - `should-burn-in-day` - Boolean
     - [Tameable](https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Tameable.html):
         - `tamed-owner` - Boolean - sets the entity as tamed and the recipient as its owner (caster of the spell or target of a Buff).
-    <!--
     - `armor_stand`:
-        - `disable-slots` - Bool or a list of [EquipmentSlot](https://jasperlorelai.eu/paperdocs/-/org/bukkit/inventory/EquipmentSlot.html).
-        - `equipment-locks` - List of configuration sections with options `slot` ([EquipmentSlot](https://jasperlorelai.eu/paperdocs/-/org/bukkit/inventory/EquipmentSlot.html)) and `lock` ([LockType](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/ArmorStand.LockType.html)).
+        - `armor-stand` section:
+            - `disable-slots` - Bool or a list of [EquipmentSlot](https://jasperlorelai.eu/paperdocs/-/org/bukkit/inventory/EquipmentSlot.html).
+            - `equipment-locks` - List of configuration sections with options `slot` ([EquipmentSlot](https://jasperlorelai.eu/paperdocs/-/org/bukkit/inventory/EquipmentSlot.html)) and `lock` ([LockType](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/ArmorStand.LockType.html)).
+    - `cat`:
+        - `cat` section:
+            - `sound-variant` - [Cat Sound Variant](https://github.com/TheComputerGeek2/MagicSpells/wiki/Registry#cat-sound-variants)
     - `chicken`:
-        - `chicken-variant` - [Chicken Variant](https://github.com/TheComputerGeek2/MagicSpells/wiki/Registry#chicken-variants)
-    -->
+        - `chicken` section:
+            - `variant` - [Chicken Variant](https://github.com/TheComputerGeek2/MagicSpells/wiki/Registry#chicken-variants)
+            - `sound-variant` - [Chicken Sound Variant](https://github.com/TheComputerGeek2/MagicSpells/wiki/Registry#chicken-sound-variants)
     - `copper_golem`:
         - `copper-golem` section:
             - `weathering-state` - [WeatheringCopperState](https://jasperlorelai.eu/paperdocs/-/io/papermc/paper/world/WeatheringCopperState.html)
+            - `golem-state` - [Copper Golem State](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/CopperGolem.State.html)
             - `oxidizing` - May be `unset`, in which case oxidation happens naturally; `waxed`, in which case it is disabled; or a (Long type) number of ticks until the next weathering state.
-    <!--
     - `command_minecart`:
-        - `command` - String
+        - `minecart` section:
+            - `command` - String
     - `cow`:
-        - `cow-variant` - [Cow Variant](https://github.com/TheComputerGeek2/MagicSpells/wiki/Registry#cow-variants)
+        - `cow` section:
+            - `variant` - [Cow Variant](https://github.com/TheComputerGeek2/MagicSpells/wiki/Registry#cow-variants)
+            - `sound-variant` - [Cow Sound Variant](https://github.com/TheComputerGeek2/MagicSpells/wiki/Registry#cow-sound-variants)
     - `falling_block`:
-        - `cancel-drop` and `hurt-entities` - Boolean
-        - `damage-per-block` - Float
-        - `max-damage` - Integer
-    -->
+        - `falling-block` section:
+            - `cancel-drop` and `hurt-entities` - Boolean
+            - `damage-per-block` - Float
+            - `max-damage` - Integer
     - [Frictional](https://jasperlorelai.eu/paperdocs/org.bukkit.entity/io/papermc/paper/entity/class-use/Frictional.html):
         - `friction-state` - `true`, `false`, or `not_set`
-    <!--
     - `goat`:
-        - `left-horn`, `right-horn`, and `screaming` - Boolean
+        - `goat` section:
+            - `has-left-horn`, `has-right-horn`, and `screaming` - Boolean
     - `hoglin`:
-        - `immune-to-zombification` and `able-to-be-hunted` - Boolean
-    -->
+        - `hoglin` section:
+            - `immune-to-zombification` and `able-to-be-hunted` - Boolean
     - `mannequin`:
         - `mannequin` section:
             - `immovable` - Boolean
@@ -97,31 +109,49 @@
                 - `uuid` - UUID formatted String
                 - `body`, `cape`, `elytra` - [Namespaced Key](https://minecraft.wiki/w/Resource_location)
                 - `model` - [SkinModel](https://jasperlorelai.eu/paperdocs/-/org/bukkit/profile/PlayerTextures.SkinModel.html)
-    <!--
     - [Minecart](https://jasperlorelai.eu/paperdocs/org.bukkit.entity.minecart/org/bukkit/entity/class-use/Minecart.html):
-        - `max-speed` - Double
-        - `slow-when-empty` - Boolean
-        - `display-block-offset` - Integer
-        - `display-block` - [Block Data](https://github.com/TheComputerGeek2/MagicSpells/wiki/Other-Data-Types#block-data)
+        - `minecart` section:
+            - `max-speed` - Double
+            - `slow-when-empty` - Boolean
+            - `display-block-offset` - Integer
+            - `display-block` - [Block Data](https://github.com/TheComputerGeek2/MagicSpells/wiki/Other-Data-Types#block-data)
+    - `pig`:
+        - `pig` section:
+            - `variant` - [Pig Variant](https://github.com/TheComputerGeek2/MagicSpells/wiki/Registry#pig-variants)
+            - `sound-variant` - [Pig Sound Variant](https://github.com/TheComputerGeek2/MagicSpells/wiki/Registry#pig-sound-variants)
     - `piglin`:
-        - `able-to-hunt` - Boolean
-        - `dancing` - Integer ticks
+        - `piglin` section:
+            - `can-hunt` - Boolean
+            - `dancing` - Integer ticks
     - [Piglin Abstract](https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/PiglinAbstract.html):
-        - `immune-to-zombification` - Boolean
+        - `piglin` section:
+            - `immune-to-zombification` - Boolean
     - [Raider](https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Raider.html):
-        - `patrol-leader`, `can-join-raid`, and `celebrating` - Boolean
+        - `raider` section:
+            - `patrol-leader`, `can-join-raid`, and `celebrating` - Boolean
     - `salmon`:
-        - `salmon-variant` - [Salmon Variant](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Salmon.Variant.html)
+        - `salmon` section:
+            - `variant` - [Salmon Variant](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Salmon.Variant.html)
+    - [Sittable](https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Sittable.html):
+        - `sitting` - Boolean 
+    - `shulker`:
+        - `shulker` section:
+            - `attach-face` - [Block Face](https://jasperlorelai.eu/paperdocs/-/org/bukkit/block/BlockFace.html) - Only cartesian block faces are allowed (N, E, S, W, up, and down)
+            - `peek` - Float (`0.0` - `1.0`)
     - `vindicator`:
-        - `johnny` - Boolean
+        - `vindicator` section:
+            - `johnny` - Boolean
+    - `zombie_nautilus`:
+        - `zombie-nautilus` section:
+            - `variant` - [Zombie Nautilus Variant](https://github.com/TheComputerGeek2/MagicSpells/wiki/Registry#zombie-nautilus-variants) 
     - `zombie_villager`:
-        - `villager-profession` - [Villager Profession](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Villager.Profession.html)
-        - `villager-type` - [Villager Type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Villager.Type.html)
-    -->
+        - `zombie-villager` section:
+            - `profession` - [Villager Profession](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Villager.Profession.html)
+            - `type` - [Villager Type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Villager.Type.html)
 - Added `.targeted.ApplyEntityDataSpell` with `entity` Entity Data to apply to the targeted entity.
 - Added `.targeted.EntityRemoveSpell`, which removes non-player entity targets from the world without the death animation.
 - Added `levitating` and `levitated` modifier conditions.
-- Added `key` (namespaced key) option to `itemcooldown`, referring to all items with the cooldown group with that key. This option takes precedence over `item`.
+- Added `key` (namespaced key) option to `itemcooldown` spell effect, referring to all items with the cooldown group with that key. This option takes precedence over `item`.
 
 
 

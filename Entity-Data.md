@@ -24,7 +24,7 @@ Entity data is a configuration section with data needed to summon an entity.
 All options aren't forced to be constants but may be expressions instead - [functions](Expression#function) for numeric [string](Expression#string) for other types that should be evaluated into the appropriate type.
 
 | Option | Description |
-|--------|-------------|
+|:-------|:------------|
 | `entity` | String with a case insensitive [Entity Type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/EntityType.html). |
 | `relative-offset` | [Vector](Other-Data-Types#vector) |
 | `glowing` | Boolean |
@@ -39,6 +39,8 @@ All options aren't forced to be constants but may be expressions instead - [func
 | `fire-ticks` | Integer |
 | `freeze-ticks` | Integer |
 | `velocity` | [Vector](Other-Data-Types#vector) |
+| `pose` | [Pose](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Pose.html) |
+| `pose-fixed` | Boolean,`false` by default |
 | `yaw` | [Angle](Other-Data-Types#angle), `~0` by default. |
 | `pitch` | [Angle](Other-Data-Types#angle), `~0` by default. |
 | `scoreboard-tags` | Can be a list of [string expressions](Expression#string) of tags to add. Alternatively, it can be a configuration section with a `clear` boolean flag, and `add`/`remove` lists of [string expression](Expression#string) tags to modify the entity with. |
@@ -119,9 +121,9 @@ Note that [Display Entities](#display-entities) are documented separately.
 
 <!-- Living Entity -->
 <details>
-<summary><h3>
+<summary>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/LivingEntity.html">Living Entity</a></h3>
-</h3></summary>
+</summary>
 
 | Option | Description |
 |--------|-------------|
@@ -147,9 +149,9 @@ Items defined in the [ItemStack](#itemstack-option) format:
 
 <!-- Mob -->
 <details>
-<summary><h3>
+<summary>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Mob.html">Mob</a></h3>
-</h3></summary>
+</summary>
 
 | Option | Description |
 |--------|-------------|
@@ -177,11 +179,39 @@ Items defined in the [ItemStack](#itemstack-option) format:
 
 
 
+<!-- Abstract Horse -->
+<details>
+<summary>
+  <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/AbstractHorse.html">Abstract Horse</a></h3>
+</summary>
+
+| Option | Description | Default |
+|--------|-------------|---------|
+| `saddled` | Boolean | `false` |
+</details>
+
+
+
+<!-- Abstract Skeleton -->
+<details>
+<summary>
+  <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/AbstractSkeleton.html">Abstract Skeleton</a></h3>
+</summary>
+
+## `skeleton` section:
+
+| Option | Description |
+|:-------|:------------|
+| `should-burn-in-day` | Boolean |
+</details>
+
+
+
 <!-- Ageable -->
 <details>
-<summary><h3>
+<summary>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Ageable.html">Ageable</a></h3>
-</h3></summary>
+</summary>
 
 | Option | Description |
 |--------|-------------|
@@ -193,9 +223,9 @@ Items defined in the [ItemStack](#itemstack-option) format:
 
 <!-- Attributable -->
 <details>
-<summary><h3>
+<summary>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/attribute/class-use/Attributable.html">Attributable</a></h3>
-</h3></summary>
+</summary>
 
 | Option | Description |
 |--------|-------------|
@@ -206,9 +236,9 @@ Items defined in the [ItemStack](#itemstack-option) format:
 
 <!-- Damageable -->
 <details>
-<summary><h3>
+<summary>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Damageable.html">Damageable</a></h3>
-</h3></summary>
+</summary>
 
 | Option | Description |
 |--------|-------------|
@@ -219,9 +249,9 @@ Items defined in the [ItemStack](#itemstack-option) format:
 
 <!-- Frictional -->
 <details>
-<summary><h3>
+<summary>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/io/papermc/paper/entity/class-use/Frictional.html">Frictional</a></h3>
-</h3></summary>
+</summary>
 
 | Option | Description |
 |:-------|:------------|
@@ -232,9 +262,9 @@ Items defined in the [ItemStack](#itemstack-option) format:
 
 <!-- Nameable -->
 <details>
-<summary><h3>
+<summary>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/class-use/Nameable.html">Nameable</a></h3>
-</h3></summary>
+</summary>
 
 | Option | Description |
 |--------|-------------|
@@ -245,9 +275,9 @@ Items defined in the [ItemStack](#itemstack-option) format:
 
 <!-- Tameable -->
 <details>
-<summary><h3>
+<summary>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Tameable.html">Tameable</a></h3>
-</h3></summary>
+</summary>
 
 | Option | Description |
 |:-------|:------------|
@@ -257,12 +287,11 @@ Items defined in the [ItemStack](#itemstack-option) format:
 
 
 
-<!-- Copper Golem -->
 <!-- Chested "Horse" -->
 <details>
-<summary><h3>
+<summary>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/ChestedHorse.html">Chested "Horse"</a></h3>
-</h3></summary>
+</summary>
 
 | Option | Description | Default |
 |--------|-------------|---------|
@@ -273,9 +302,9 @@ Items defined in the [ItemStack](#itemstack-option) format:
 
 <!-- Collar Colorable -->
 <details>
-<summary><h3>
+<summary>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/io/papermc/paper/entity/class-use/CollarColorable.html">Collar Colorable</a></h3>
-</h3></summary>
+</summary>
 
 | Option | Description |
 |:------:|:-----------:|
@@ -286,11 +315,10 @@ Items defined in the [ItemStack](#itemstack-option) format:
 
 <!-- Steerable -->
 <details>
-<summary><h3>
+<summary>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Steerable.html">Steerable</a></h3>
-</h3></summary>
+</summary>
 
-Horses have this too, but in their own section.
 | Option | Description | Default |
 |--------|-------------|---------|
 | `saddled` | Boolean | `false` |
@@ -301,8 +329,23 @@ Horses have this too, but in their own section.
 <details>
 <summary><h3><code>item</code></h3></summary>
 
+## `item` section:
+
 | Option | Description |
-|--------|-------------|
+|:-------|:------------|
+| `dropped-item`  | [ItemStack](#itemstack-option) |
+| `will-age` | Boolean |
+| `pickup-delay` | Integer |
+| `can-mob-pickup` | Boolean |
+| `can-player-pickup` | Boolean |
+
+
+## Base section:
+
+Old option names/paths for backward support.
+
+| Option | Description |
+|:-------|:------------|
 | `dropped-item` or `material` | [ItemStack](#itemstack-option) |
 | `will-age` | Boolean |
 | `pickup-delay` | Integer |
@@ -315,9 +358,24 @@ Horses have this too, but in their own section.
 <details>
 <summary><h3><code>falling_block</code></h3></summary>
 
+## `falling-block` section:
+
 | Option | Description |
-|--------|-------------|
-| `falling-block` (old `material`) | [Block Data](Other-Data-Types#block-data) |
+|:-------|:------------|
+| `block` | [Block Data](Other-Data-Types#block-data) |
+| `cancel-drop` | Boolean |
+| `hurt-entities` | Boolean |
+| `damage-per-block` | Float |
+| `max-damage` | Integer |
+
+
+## Base section:
+
+Old option names/paths for backward support.
+
+| Option | Description |
+|:-------|:------------|
+| `falling-block` or `material` | [Block Data](Other-Data-Types#block-data) |
 </details>
 
 
@@ -325,8 +383,21 @@ Horses have this too, but in their own section.
 <details>
 <summary><h3><code>armor_stand</code></h3></summary>
 
+## `armor-stand` section:
+
+| Option | Description |
+|:-------|:------------|
+|  | **Options below are supported here.** |
+| `disable-slots` | Bool or a list of [EquipmentSlot](https://jasperlorelai.eu/paperdocs/-/org/bukkit/inventory/EquipmentSlot.html) |  |
+| `equipment-locks` | List of configuration sections with options `slot` ([EquipmentSlot](https://jasperlorelai.eu/paperdocs/-/org/bukkit/inventory/EquipmentSlot.html)) and `lock` ([LockType](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/ArmorStand.LockType.html)) |
+
+
+## Base section:
+
+Use these options in the `armor-stand` section. They are supported in the base section for backwards support.
+
 | Option | Description | Default |
-|--------|-------------|---------|
+|:-------|:------------|:--------|
 | `small` | Boolean | `false` |
 | `has-arms` | Boolean | `true` |
 | `marker` | Boolean | `false` |
@@ -350,7 +421,21 @@ Horses have this too, but in their own section.
 | Option | Description |
 |:-------|:------------|
 | `weathering-state` | [WeatheringCopperState](https://jasperlorelai.eu/paperdocs/-/io/papermc/paper/world/WeatheringCopperState.html) |
+| `golem-state` | [Copper Golem State](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/CopperGolem.State.html) |
 | `oxidizing` | Can be:</br>- `unset` - oxidation happens naturally</br>- `waxed` - oxidation is disabled</br>- **Long** number of ticks until the next weathering state |
+</details>
+
+
+
+<details>
+<summary><h3><code>cow</code></h3></summary>
+
+## `cow` section:
+
+| Option | Description |
+|:-------|:------------|
+| `variant` | [Cow Variant](Registry#cow-variants) |
+| `sound-variant` | [Cow Sound Variant](Registry#cow-sound-variants) |
 </details>
 
 
@@ -397,8 +482,19 @@ If the texture fields are used, they will override the profile fields. Otherwise
 <details>
 <summary><h3><code>slime</code></h3></summary>
 
+## `slime` section:
+
 | Option | Description | Default |
-|--------|-------------|---------|
+|:-------|:------------|:-------:|
+| `size` | Integer | `0` |
+
+
+## Base section:
+
+Old option names/paths for backward support.
+
+| Option | Description | Default |
+|:-------|:------------|:-------:|
 | `size` | Integer | `0` |
 </details>
 
@@ -417,9 +513,35 @@ If the texture fields are used, they will override the profile fields. Otherwise
 <details>
 <summary><h3><code>shulker</code></h3></summary>
 
-| Option | Description | Default |
-|--------|-------------|---------|
-| `shulker-color` (old `color`) | [DyeColor](https://jasperlorelai.eu/paperdocs/-/org/bukkit/DyeColor.html) |  |
+## `shulker` section:
+
+| Option | Description |
+|:-------|:------------|
+| `color` | [DyeColor](https://jasperlorelai.eu/paperdocs/-/org/bukkit/DyeColor.html) |
+| `attach-face` | [Block Face](https://jasperlorelai.eu/paperdocs/-/org/bukkit/block/BlockFace.html) - Only cartesian block faces are allowed (N, E, S, W, up, and down) |
+| `peek` | Float (`0.0` - `1.0`) |
+
+
+## Base section:
+
+Old option names/paths for backward support.
+
+| Option | Description |
+|:-------|:------------|
+| `shulker-color` (old `color`) | [DyeColor](https://jasperlorelai.eu/paperdocs/-/org/bukkit/DyeColor.html) |
+</details>
+
+
+
+<!-- Sittable -->
+<details>
+<summary>
+  <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Sittable.html">Sittable</a></h3>
+</summary>
+
+| Option | Description |
+|:-------|:------------|
+| `sitting` | Boolean |
 </details>
 
 
@@ -427,8 +549,20 @@ If the texture fields are used, they will override the profile fields. Otherwise
 <details>
 <summary><h3><code>sheep</code></h3></summary>
 
+## `sheep` section:
+
 | Option | Description | Default |
-|--------|-------------|---------|
+|:-------|:------------|:-------:|
+| `sheared` | Boolean | `false` |
+| `color` | [DyeColor](https://jasperlorelai.eu/paperdocs/-/org/bukkit/DyeColor.html) |  |
+
+
+## Base section:
+
+Old option names/paths for backward support.
+
+| Option | Description | Default |
+|:-------|:------------|:-------:|
 | `sheared` | Boolean | `false` |
 | `sheep-color` (old `color`) | [DyeColor](https://jasperlorelai.eu/paperdocs/-/org/bukkit/DyeColor.html) |  |
 </details>
@@ -436,23 +570,46 @@ If the texture fields are used, they will override the profile fields. Otherwise
 
 
 <details>
-<summary><h3><code>skeleton</code></h3></summary>
+<summary><h3><code>wolf</code></h3></summary>
+
+See [**Collar Colorable**](#collar-colorable).
+
+## `wolf` section:
 
 | Option | Description | Default |
 |:-------|:------------|:-------:|
-| `should-burn-in-day` | Boolean | `false` |
+| `anrgy` | Boolean | `false` |
+| `variant` | [Wolf Variant](Registry#wolf-variants) |  |
+
+
+## Base section:
+
+Old option names/paths for backward support.
+
+| Option | Description | Default |
+|:-------|:------------|:-------:|
+| `anrgy` | Boolean | `false` |
+| `color` | Old name for [**Collar Colorable** entities' `collar-color` option](#collar-colorable) |  |
+| `wolf-variant` | [Wolf Variant](Registry#wolf-variants) |  |
 </details>
 
 
 
+<!-- Minecart -->
 <details>
-<summary><h3><code>wolf</code></h3></summary>
+<summary>
+  <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity.minecart/org/bukkit/entity/class-use/Minecart.html">Minecart</a></h3>
+</summary>
 
-| Option | Description | Default |
-|--------|-------------|---------|
-| `anrgy` | Boolean | `false` |
-| `color` | Old name for [**Collar Colorable** entities' `collar-color` option](#collar-colorable) |  |
-| `wolf-variant` | [Wolf Variant](Registry#wolf-variants) |  |
+## `minecart` section:
+
+| Option | Description |
+|:-------|:------------|
+| `max-speed` | Double |
+| `slow-when-empty` | Boolean |
+| `display-block-offset` | Integer |
+| `display-block` | [Block Data](Other-Data-Types#block-data) |
+| `command` | String, for `command_block_minecart`. |
 </details>
 
 
@@ -470,11 +627,22 @@ If the texture fields are used, they will override the profile fields. Otherwise
 <details>
 <summary><h3><code>horse</code></h3></summary>
 
+## `horse` section:
+
+| Option | Description |
+|:-------|:------------|
+| `color` | [Horse Color](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Horse.Color.html) |  |
+| `style` | [Horse Style](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Horse.Style.html) |  |
+
+
+## Base section:
+
+Old option names/paths for backward support.
+
 | Option | Description | Default |
-|--------|-------------|---------|
-| `saddled` | Boolean | `false` |
-| `horse-color` (old `color`) | [Horse Color](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Horse.Color.html) |  |
-| `horse-style` (old `style`) | [Horse Style](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Horse.Style.html) |  |
+|:-------|:------------|:-------:|
+| `horse-color` or `color` | [Horse Color](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Horse.Color.html) |  |
+| `horse-style` or `style` | [Horse Style](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Horse.Style.html) |  |
 </details>
 
 
@@ -482,9 +650,37 @@ If the texture fields are used, they will override the profile fields. Otherwise
 <details>
 <summary><h3><code>rabbit</code></h3></summary>
 
+## `rabbit` section:
+
 | Option | Description |
-|--------|-------------|
-| `rabbit-type` (old `type`) | [Rabbit Type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Rabbit.Type.html) |
+|:-------|:------------|
+| `type` | [Rabbit Type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Rabbit.Type.html) |
+
+
+## Base section:
+
+Old option names/paths for backward support.
+
+| Option | Description |
+|:-------|:------------|
+| `rabbit-type` or `type` | [Rabbit Type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Rabbit.Type.html) |
+</details>
+
+
+
+<!-- Raider -->
+<details>
+<summary>
+  <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Raider.html">Raider</a></h3>
+</summary>
+
+## `raider` section:
+
+| Option | Description |
+|:-------|:------------|
+| `patrol-leader` | Boolean |
+| `can-join-raid` | Boolean |
+| `celebrating` | Boolean |
 </details>
 
 
@@ -492,10 +688,22 @@ If the texture fields are used, they will override the profile fields. Otherwise
 <details>
 <summary><h3><code>llama</code></h3></summary>
 
+## `llama` section:
+
 | Option | Description |
-|--------|-------------|
-| `llama-variant` (old `color`) | [Llama Color](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Llama.Color.html) |
-| `llama-decor` (old `material`) | Case insensitive [Material](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html) as decor. |
+|:-------|:------------|
+| `variant` | [Llama Color](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Llama.Color.html) |
+| `decor` | [Material](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html) |
+
+
+## Base section:
+
+Old option names/paths for backward support.
+
+| Option | Description |
+|:-------|:------------|
+| `llama-variant` or `color` | [Llama Color](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Llama.Color.html) |
+| `llama-decor` or `material` | Case insensitive [Material](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html) as decor. |
 </details>
 
 
@@ -513,8 +721,20 @@ If the texture fields are used, they will override the profile fields. Otherwise
 <details>
 <summary><h3><code>villager</code></h3></summary>
 
+## `villager` section:
+
 | Option | Description |
-|--------|-------------|
+|:-------|:------------|
+| `type` | [Villager Type](Registry#villager-types) |
+| `profession` (old `type`) | [Villager Profession](Registry#villager-professions) |
+
+
+## Base section:
+
+Old option names/paths for backward support.
+
+| Option | Description |
+|:-------|:------------|
 | `villager-type` | [Villager Type](Registry#villager-types) |
 | `villager-profession` (old `type`) | [Villager Profession](Registry#villager-professions) |
 </details>
@@ -522,10 +742,34 @@ If the texture fields are used, they will override the profile fields. Otherwise
 
 
 <details>
+<summary><h3><code>vindicator</code></h3></summary>
+
+## `vindicator` section:
+
+| Option | Description |
+|:-------|:------------|
+| `johnny` | Boolean |
+</details>
+
+
+
+<details>
 <summary><h3><code>phantom</code></h3></summary>
 
+## `phantom` section:
+
 | Option | Description | Default |
-|--------|-------------|---------|
+|:-------|:------------|:-------:|
+| `size` | Integer | `0` |
+| `should-burn-in-day` | Boolean | `false` |
+
+
+## Base section:
+
+Old option names/paths for backward support.
+
+| Option | Description | Default |
+|:-------|:------------|:-------:|
 | `size` | Integer | `0` |
 | `should-burn-in-day` | Boolean | `false` |
 </details>
@@ -533,10 +777,62 @@ If the texture fields are used, they will override the profile fields. Otherwise
 
 
 <details>
+<summary><h3><code>pig</code></h3></summary>
+
+## `pig` section:
+
+| Option | Description |
+|:-------|:------------|
+| `variant` | [Pig Variant](Registry#pig-variants) |
+| `sound-variant` | [Pig Sound Variant](Registry#pig-sound-variants) |
+</details>
+
+
+
+<details>
+<summary><h3><code>piglin</code></h3></summary>
+
+## `piglin` section:
+
+| Option | Description |
+|:-------|:------------|
+| `can-hunt` | Boolean |
+| `dancing` | Integer ticks |
+</details>
+
+
+
+<!-- Piglin Abstract -->
+<details>
+<summary>
+  <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/PiglinAbstract.html">Piglin Abstract</a></h3>
+</summary>
+
+## `piglin` section:
+
+| Option | Description |
+|:-------|:------------|
+| `immune-to-zombification` | Boolean |
+</details>
+
+
+
+<details>
 <summary><h3><code>pufferfish</code></h3></summary>
 
+## `pufferfish` section:
+
 | Option | Description | Default |
-|--------|-------------|---------|
+|:-------|:------------|:-------:|
+| `puff-state` | Integer | `0` |
+
+
+## Base section:
+
+Old option names/paths for backward support.
+
+| Option | Description | Default |
+|:-------|:------------|:-------:|
 | `size` | Integer | `0` |
 </details>
 
@@ -563,11 +859,48 @@ tropical-fish:
 
 
 <details>
-<summary><h3><code>cat</code></h3></summary>
+<summary><h3><code>salmon</code></h3></summary>
+
+## `salmon` section:
 
 | Option | Description |
-|--------|-------------|
-| `cat-variant` (old `type`) | [Cat Variant](Registry#cat-variants) |
+|:-------|:------------|
+| `variant` | [Salmon Variant](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Salmon.Variant.html) |
+</details>
+
+
+
+<details>
+<summary><h3><code>cat</code></h3></summary>
+
+## `cat` section:
+
+| Option | Description |
+|:-------|:------------|
+| `variant` | [Cat Variant](Registry#cat-variants) |
+| `sound-variant` | [Cat Sound Variant](Registry#cat-sound-variants) |
+
+
+## Base section:
+
+Old option names/paths for backward support.
+
+| Option | Description |
+|:-------|:------------|
+| `cat-variant` or `type` | [Cat Variant](Registry#cat-variants) |
+</details>
+
+
+
+<details>
+<summary><h3><code>chicken</code></h3></summary>
+
+## `chicken` section:
+
+| Option | Description |
+|:-------|:------------|
+| `variant` | [Chicken Variant](Registry#chicken-variants) |
+| `sound-variant` | [Chicken Sound Variant](Registry#chicken-sound-variants) |
 </details>
 
 
@@ -575,8 +908,20 @@ tropical-fish:
 <details>
 <summary><h3><code>panda</code></h3></summary>
 
+## `panda` section:
+
 | Option | Description |
-|--------|-------------|
+|:-------|:------------|
+| `main-gene` | [Panda Gene](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Panda.Gene.html) |
+| `hidden-gene` | [Panda Gene](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Panda.Gene.html) |
+
+
+## Base section:
+
+Old option names/paths for backward support.
+
+| Option | Description |
+|:-------|:------------|
 | `main-gene` | [Panda Gene](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Panda.Gene.html) |
 | `hidden-gene` | [Panda Gene](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Panda.Gene.html) |
 </details>
@@ -596,9 +941,20 @@ tropical-fish:
 <details>
 <summary><h3><code>axolotl</code></h3></summary>
 
+## `axolotl` section:
+
 | Option | Description |
-|--------|-------------|
-| `axolotl-variant` (old `type`) | [Variant](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Axolotl.Variant.html) |
+|:-------|:------------|
+| `variant` | [Variant](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Axolotl.Variant.html) |
+
+
+## Base section:
+
+Old option names/paths for backward support.
+
+| Option | Description |
+|:-------|:------------|
+| `axolotl-variant` or `type` | [Variant](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Axolotl.Variant.html) |
 </details>
 
 
@@ -606,9 +962,47 @@ tropical-fish:
 <details>
 <summary><h3><code>frog</code></h3></summary>
 
+## `frog` section:
+
 | Option | Description |
-|--------|-------------|
-| `frog-variant` (old `type`) | [Frog Variant](Registry#frog-variants) |
+|:-------|:------------|
+| `variant` | [Frog Variant](Registry#frog-variants) |
+
+
+## Base section:
+
+Old option names/paths for backward support.
+
+| Option | Description |
+|:-------|:------------|
+| `frog-variant` or `type` | [Frog Variant](Registry#frog-variants) |
+</details>
+
+
+
+<details>
+<summary><h3><code>goat</code></h3></summary>
+
+## `goat` section:
+
+| Option | Description |
+|:-------|:------------|
+| `has-left-horn` | Boolean |
+| `has-right-horn` | Boolean |
+| `screaming` | Boolean |
+</details>
+
+
+
+<details>
+<summary><h3><code>hoglin</code></h3></summary>
+
+## `hoglin` section:
+
+| Option | Description |
+|:-------|:------------|
+| `immune-to-zombification` | Boolean |
+| `able-to-be-hunted` | Boolean |
 </details>
 
 
@@ -616,8 +1010,21 @@ tropical-fish:
 <details>
 <summary><h3><code>interaction</code></h3></summary>
 
-| Option | Description | Type |
-|:-------|:------------|:----:|
+## `interaction` section:
+
+| Option | Description |
+|:-------|:------------|
+| `height` | Float |
+| `width` | Float |
+| `responsive` | Sets if this interaction entity should trigger a response when interacted with. | Boolean |
+
+
+## Base section:
+
+Old option names/paths for backward support.
+
+| Option | Description |
+|:-------|:------------|
 | `interaction-height` | Float |
 | `interaction-width` | Float |
 | `responsive` | Sets if this interaction entity should trigger a response when interacted with. | Boolean |
@@ -628,9 +1035,45 @@ tropical-fish:
 <details>
 <summary><h3><code>zombie</code></h3></summary>
 
+## `zombie` section:
+
 | Option | Description | Default |
 |:-------|:------------|:-------:|
 | `should-burn-in-day` | Boolean | `false` |
+
+
+## Base section:
+
+Old option names/paths for backward support.
+
+| Option | Description | Default |
+|:-------|:------------|:-------:|
+| `should-burn-in-day` | Boolean | `false` |
+</details>
+
+
+
+<details>
+<summary><h3><code>zombie_nautilus</code></h3></summary>
+
+## `zombie-nautilus` section:
+
+| Option | Description |
+|:-------|:------------|
+| `variant` | [Zombie Nautilus Variant](Registry#zombie-nautilus-variants) |
+</details>
+
+
+
+<details>
+<summary><h3><code>zombie_villager</code></h3></summary>
+
+## `zombie-villager` section:
+
+| Option | Description |
+|:-------|:------------|
+| `type` | [Villager Type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Villager.Type.html) |
+| `profession` | [Villager Profession](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Villager.Profession.html) |
 </details>
 
 
