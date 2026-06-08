@@ -19,7 +19,7 @@ spell-class: ".instant.BlockBeamSpell"
 # [Spell Effect Positions](Spell-Effects#effect-positions):
 
 * `disabled` - Plays the effect at the block the beam collided on.
-* `delayed` - Plays the effect at the block the beam collided on if it landed in a no-magic zone that fizzled the beam.
+* `delayed` - Plays the effect at the location the beam ended on if it did not collide with a block. It does not play the effect if the beam fizzled due to ending in a no-magic zone.
 * `special` - Plays the effect at the projectile's location as it flies per `interval`.
 
 
