@@ -4,8 +4,10 @@
 spell-class: ".targeted.AreaScanSpell"
 ```
 
-> [!Example]
-> item-trashcan-areascan:
+# Example:
+
+```yaml
+  item-trashcan-areascan:
     spell-class: ".targeted.AreaScanSpell"
     radius: 7
     str-on-cooldown: ""
@@ -14,7 +16,7 @@ spell-class: ".targeted.AreaScanSpell"
     spell: item-trashcan-buff(mode=full)
     blocks: 
         - tuff_brick_wall
-
+```
 
 
 # [`targeting` cast argument values](Cast-arguments#targeting):
