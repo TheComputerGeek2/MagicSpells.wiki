@@ -31,7 +31,7 @@ A targeted spell that casts a lightning strike on the targeted block or player.
 | `additional-damage` | The amount of damage to deal on the secondary hit that comes with vanilla lightning strikes. | Double | `0` |
 | `power-affects-additional-damage` | **Since 4.0 Beta 13.** | Boolean | `true` |
 | `zap-pigs` | Defines whether the bolt should be able to turn pigs into zombie pig men. | Boolean | `true` |
-| `no-damage` | Defines whether the initial strike should deal damage or not. | Boolean | `false` |
+| `no-damage` | Defines whether the lightning effect should only be an effect. | Boolean | `false` |
 | `check-plugins` | Defines whether the spell should check damage-related plugins. | Boolean | `true` |
 | `charge-creepers` | Defines whether the bolt should be able to charge creepers. | Boolean | `true` |
 | `transform-entities` | **Since 4.0 Beta 17.** When `false`, the lightning will not transform entities (turn villagers to witches, pigs to zombified piglins, etc.). | Boolean | `true` |
