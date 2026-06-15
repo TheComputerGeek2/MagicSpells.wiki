@@ -4,19 +4,9 @@
 spell-class: ".targeted.AreaScanSpell"
 ```
 
-# Example:
+> [!IMPORTANT]
+> Introduced in **4.0 Beta 13**.
 
-```yaml
-  item-trashcan-areascan:
-    spell-class: ".targeted.AreaScanSpell"
-    radius: 7
-    str-on-cooldown: ""
-    sound-on-cooldown: lom:sfx.skillcooldown
-    point-blank: false
-    spell: item-trashcan-buff(mode=full)
-    blocks: 
-        - tuff_brick_wall
-```
 
 
 # [`targeting` cast argument values](Cast-arguments#targeting):
@@ -58,3 +48,18 @@ Capable of searching for blocks within a certain radius and casting spells on th
 | `blocks` | When defined, any blocks scanned must match at least one of the block data specified. | [Block data](Other-Data-Types#block-data) String List |  | `false` |
 | `denied-blocks` | When defined, any blocks scanned must not match any of the block data specified. | [Block data](Other-Data-Types#block-data) String List |  | `false` |
 | `scan-modifiers` | Location [[modifiers]] which is checked against each block in the scan. `location-modifiers` are only checked for the initial block. | String List |  | `false` |
+
+
+
+# Example:
+
+```yaml
+  item-trashcan-areascan:
+    spell-class: ".targeted.AreaScanSpell"
+    radius: 7
+    str-on-cooldown: ""
+    point-blank: false
+    spell: item-trashcan-buff
+    blocks: 
+        - tuff_brick_wall
+```
