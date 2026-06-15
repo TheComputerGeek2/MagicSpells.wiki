@@ -4,8 +4,16 @@
 spell-class: ".targeted.AreaScanSpell"
 ```
 
-> [!WARNING]
-> Introduced in 4.0 Beta 13.
+> [!Example]
+> item-trashcan-areascan:
+    spell-class: ".targeted.AreaScanSpell"
+    radius: 7
+    str-on-cooldown: ""
+    sound-on-cooldown: lom:sfx.skillcooldown
+    point-blank: false
+    spell: item-trashcan-buff(mode=full)
+    blocks: 
+        - tuff_brick_wall
 
 
 
