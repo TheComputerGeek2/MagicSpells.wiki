@@ -14,7 +14,7 @@ This effect creates a model of an atom with a nucleus and one or more orbitals.
 
 # Configuration:
 
-## [Overridden](Effectlib-effect#commonly-overridden):
+## [Overridden](Effectlib-Effect#commonly-overridden):
 
 | Option | Default |
 |:-------|:-------:|

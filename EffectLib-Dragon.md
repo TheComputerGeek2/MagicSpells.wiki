@@ -14,7 +14,7 @@ This effect shoots strands of fire that shoot out in arcs.
 
 # Configuration:
 
-## [Overridden](Effectlib-effect#commonly-overridden):
+## [Overridden](Effectlib-Effect#commonly-overridden):
 
 | Option | Default |
 |:-------|:-------:|

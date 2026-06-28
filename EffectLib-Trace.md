@@ -14,7 +14,7 @@ This effect creates a trail of particles behind the target entity.
 
 # Configuration:
 
-## [Overridden](Effectlib-effect#commonly-overridden):
+## [Overridden](Effectlib-Effect#commonly-overridden):
 
 | Option | Default |
 |:-------|:-------:|

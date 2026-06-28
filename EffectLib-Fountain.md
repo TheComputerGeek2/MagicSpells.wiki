@@ -14,7 +14,7 @@ This effect creates a fountain of particles shooting up in the sky.
 
 # Configuration:
 
-## [Overridden](Effectlib-effect#commonly-overridden):
+## [Overridden](Effectlib-Effect#commonly-overridden):
 
 | Option | Default |
 |:-------|:-------:|

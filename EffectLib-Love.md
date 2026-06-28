@@ -14,7 +14,7 @@ This effect causes hearts to bubble out of the target.
 
 # Configuration:
 
-## [Overridden](Effectlib-effect#commonly-overridden):
+## [Overridden](Effectlib-Effect#commonly-overridden):
 
 | Option | Default |
 |:-------|:-------:|

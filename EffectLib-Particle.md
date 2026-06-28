@@ -14,7 +14,7 @@ This effect plays a single particle that can be instant, repeating, or delayed b
 
 # Configuration:
 
-## [Overridden](Effectlib-effect#commonly-overridden):
+## [Overridden](Effectlib-Effect#commonly-overridden):
 
 | Option | Default |
 |:-------|:-------:|

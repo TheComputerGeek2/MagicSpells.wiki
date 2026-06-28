@@ -14,7 +14,7 @@ This effect creates a simple graph of an equation using separate x and y equatio
 
 # Configuration:
 
-## [Overridden](Effectlib-effect#commonly-overridden):
+## [Overridden](Effectlib-Effect#commonly-overridden):
 
 | Option | Default |
 |:-------|:-------:|

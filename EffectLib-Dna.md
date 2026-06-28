@@ -15,7 +15,7 @@ This effect extends a strand of DNA with helixes rotating around a base.
 
 # Configuration:
 
-## [Overridden](Effectlib-effect#commonly-overridden):
+## [Overridden](Effectlib-Effect#commonly-overridden):
 
 | Option | Default |
 |:-------|:-------:|

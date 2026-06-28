@@ -14,7 +14,7 @@ This effect makes the target look like they are bleeding, and can optionally app
 
 # Configuration:
 
-## [Overridden](Effectlib-effect#commonly-overridden):
+## [Overridden](Effectlib-Effect#commonly-overridden):
 
 | Option | Default |
 |:-------|:-------:|

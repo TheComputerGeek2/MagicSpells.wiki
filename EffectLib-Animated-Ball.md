@@ -14,7 +14,7 @@ This effect creates an animated swirl that follows the shape of a sphere.
 
 # Configuration:
 
-## [Overridden](Effectlib-effect#commonly-overridden):
+## [Overridden](Effectlib-Effect#commonly-overridden):
 
 | Option | Default |
 |:-------|:-------:|

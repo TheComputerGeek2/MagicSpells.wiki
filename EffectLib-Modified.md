@@ -14,7 +14,7 @@ This effect modifies any other effect using equations. Equations can be applied 
 
 # Configuration:
 
-## [Overridden](Effectlib-effect#commonly-overridden):
+## [Overridden](Effectlib-Effect#commonly-overridden):
 
 | Option | Default |
 |:-------|:-------:|

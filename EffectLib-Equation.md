@@ -14,7 +14,7 @@ This effect uses equations to render a particle each tick. It is capable of disp
 
 # Configuration:
 
-## [Overridden](Effectlib-effect#commonly-overridden):
+## [Overridden](Effectlib-Effect#commonly-overridden):
 
 | Option | Default |
 |:-------|:-------:|
