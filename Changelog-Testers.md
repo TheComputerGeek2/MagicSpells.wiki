@@ -155,6 +155,7 @@
 - Added `levitating` and `levitated` modifier conditions.
 - Added `key` ([Identifier](https://minecraft.wiki/w/Identifier)) option to `itemcooldown` spell effect, referring to all items with the cooldown group with that key. This option takes precedence over `item`.
 - Added `item-model` ([Identifier](https://minecraft.wiki/w/Identifier)) to **Magic Items** (string and section) format.
+- Added `ignore-cast-item-item-model` to `general.yml`.
 - `.instant.TimeSpell`:
     - Added `time` as an alias to `time-to-set`.
     - Added `add-time` and `set-player-time` boolean toggles. Player time can be reset with `time: 0`.
