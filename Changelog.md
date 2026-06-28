@@ -1,5 +1,5 @@
 > [!NOTE]
-> `4.0 Beta 19` has been tested on `1.21.10` and `1.21.11`.
+> `4.0 Beta 19` has been tested on `26.1.2` and `26.2`.
 
 
 
