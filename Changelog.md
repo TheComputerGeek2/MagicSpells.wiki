@@ -3,7 +3,7 @@
 
 
 
-### Breaking Changes:
+## Breaking Changes:
 
 - Removed `/ms util download/update/saveskin` and their permissions (`magicspells.command.util.download/update/saveskin`).
 - `/ms magicitem` syntax changed from `<magicItem> [amount] [player]` to `<players> <magicItem> [amount] --drop-leftover`.
@@ -11,7 +11,7 @@
 
 
 
-### Changes:
+## Changes:
 
 - All commands now support MC entity selectors.
 - `/ms reload [players]` - now supports multiple entities.
@@ -29,7 +29,7 @@
 
 
 
-### Additions:
+## Additions:
 
 - Added `disable-slots` to `armorstand` spell effect. Boolean, defaulting to `true`.
 - New Entity Data options:
