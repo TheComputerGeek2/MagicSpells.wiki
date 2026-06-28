@@ -98,6 +98,7 @@ The options below must be under a `glow-spell-scoreboard-teams` section. They ar
 | `ignore-cast-item-author` | Whether to ignore the book author of cast items. | Boolean | `true` |
 | `ignore-cast-item-lore` | Whether to ignore the lore of cast items. | Boolean | `true` |
 | `ignore-cast-item-custom-model-data` | Whether to ignore the custom model data of cast items. | Boolean | `true` |
+| `ignore-cast-item-item-model` | **Since 4.0 Beta 19.** Whether to ignore the `item_model` component of cast items. | Boolean | `true` |
 | `ignore-cast-item-durability` | A list of [Materials](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html) to ignore durability on when looking at cast items. | String List | |
 
 

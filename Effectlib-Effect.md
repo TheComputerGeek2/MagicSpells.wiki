@@ -211,6 +211,31 @@ Used by particles: `vibration`
 | `dragonBreathPower` | Float |
 
 
+#### `Geyser`:
+
+> [!NOTE]
+> **Since 4.0 Beta 19.**
+
+Used by particles: `geyser`, `geyser_plume`
+
+| Option | Type |
+|:-------|:----:|
+| `geyserWaterBlocks` | Integer |
+
+
+#### `GeyserBase`:
+
+> [!NOTE]
+> **Since 4.0 Beta 19.**
+
+Used by particles: `geyser_base`, `geyser_poof`
+
+| Option | Type |
+|:-------|:----:|
+| `geyserWaterBlocks` | Integer |
+| `geyserBurstImpulse` | Float |
+
+
 
 ---
 <!--suppress HtmlDeprecatedAttribute -->

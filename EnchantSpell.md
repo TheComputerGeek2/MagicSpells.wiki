@@ -18,11 +18,7 @@ This spell allows the caster to enchant an item with the provided enchantments.
 |:-------|:------------|:----:|:-------:|
 | `enchantments` | List of enchantment lines in the format: <code>[(enchantment)](Registry#enchantments) (level)</code>. | String List |  |
 | `safe-enchants` | Whether to respect max levels and item types for an enchantment. **Since 4.0 Beta 13** this option supports dynamic values through [string](Expression#string) expressions. | Boolean | `true` |
-
-
-## NOTE:
-
-This spell has no debugging on whether the enchantment is correct or not, so test it before using it in "production".
+| `require-supported-item` | **Since 4.0 Beta 19.** When disabled, this allows items which are normally not supported by an enchantment to be enchanted on the item. This will always pass for `book`. | Boolean | `true` |
 
 
 

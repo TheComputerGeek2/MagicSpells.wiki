@@ -1,11 +1,11 @@
 > [!NOTE]
-> `4.0 Beta 19` has been tested on `26.1.2`.
+> `4.0 Beta 19` has been tested on `26.1.2` and `26.2`.
 
 <!--
   Please don't use relative links to the wiki page, as this ensures the markdown is valid in Releases.
 
   Commits since last build: https://github.com/TheComputerGeek2/MagicSpells/compare/4.0-Beta-18...main
-  Commits since last edit: https://github.com/TheComputerGeek2/MagicSpells/compare/af42d81...main
+  Commits since last edit: https://github.com/TheComputerGeek2/MagicSpells/compare/232ff92...main
 -->
 
 
@@ -31,6 +31,8 @@
 - The `default` parameter in the `%arg:<index>:<default>%` placeholder is now optional (evaluates into an empty string).
 - The `item` option in `itemcooldown` now supports **Magic Item String**.
 - Spell files (files named `spell*.yml`) can now recursively be stored in spell folders (named `spells*`), not just on the first level - applies to spell folders too.
+- `TimeSpell` can now target players when cast as a sub-spell.
+- Removed the default `TimeSpell` message for `str-announce` for convenience.
 
 
 
@@ -151,7 +153,29 @@
 - Added `.targeted.ApplyEntityDataSpell` with `entity` Entity Data to apply to the targeted entity.
 - Added `.targeted.EntityRemoveSpell`, which removes non-player entity targets from the world without the death animation.
 - Added `levitating` and `levitated` modifier conditions.
-- Added `key` (namespaced key) option to `itemcooldown` spell effect, referring to all items with the cooldown group with that key. This option takes precedence over `item`.
+- Added `key` ([Identifier](https://minecraft.wiki/w/Identifier)) option to `itemcooldown` spell effect, referring to all items with the cooldown group with that key. This option takes precedence over `item`.
+- Added `item-model` ([Identifier](https://minecraft.wiki/w/Identifier)) to **Magic Items** (string and section) format.
+- `.instant.TimeSpell`:
+    - Added `time` as an alias to `time-to-set`.
+    - Added `add-time` and `set-player-time` boolean toggles. Player time can be reset with `time: 0`.
+- `.targeted.PasteSpell`:
+    - Added `paste-structure-void` (boolean, defaults to `false`) - Toggle whether `structure_void` within the schematic will be placed or ignored.
+    - Added `prevent-overwrite` - May be a boolean or a ([Predicate](https://github.com/TheComputerGeek2/MagicSpells/wiki/Other-Data-Types#predicate) of [Material](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html), but exclusively block types) - When unspecified or empty, all blocks are overwritten like usual. When `true`, after filtering out `paste-air` & `paste-structure-void`, this option will prevent the paste from succeeding if a schematic block overrides any block in the world. When a Predicate, it only prevents overwriting of blocks that match the predicate. For example, you can allow the replacement of blocks that have the [`#replaceable`](https://minecraft.wiki/w/Block_tag_(Java_Edition)#replaceable) tag (plants, liquids, water, etc. - **but also `light` blocks**). But you can easily prevent extra blocks with the predicate, like `light`, `barrier`, `bedrock`, etc.
+
+      ```yml
+      prevent-overwrite: "!#replaceable && (light && bedrock && barrier)"`
+      ```
+
+- Added `.instant.WeatherSpell`:
+    - `rain` and `thunder` - Boolean values, unset by default.
+    - `duration-clear`, `duration-weather`, `duration-thunder` - Integer ticks. These options override the default randomised weather clocks caused by `rain` & `thunder`.
+    - `player-weather` - Ignores all other options because it affects only the player weather. Can be `clear`, `downfall` or `reset`.
+- Added `experience` spell effect with integer options `level` and `progress` (`[0, 100]` interval), and a `reset` boolean option. The spell effect can fake the change in experience level and/or progress for the player target of the effect.
+- Added `require-supported-item` to `EnchantSpell`, a boolean option, defaulting to `true`. When disabled, this allows items which are normally not supported by an enchantment to be enchanted on the item. This will always pass for `book`.
+- Added options to `ParticleCloudSpell` for configuring the appearance of the `trail` particle. Under a `trail` section, you can now configure `color` ([Color](https://github.com/TheComputerGeek2/MagicSpells/wiki/Other-Data-Types#color)), `duration` (Integer), `target-offset` ([Vector](https://github.com/TheComputerGeek2/MagicSpells/wiki/Other-Data-Types#vector)), and `target-relative-offset` ([Vector](https://github.com/TheComputerGeek2/MagicSpells/wiki/Other-Data-Types#vector)).
+- Added options to configure the `26.2` geyser particles:
+    - To the `particles` spell effect and the `ParticleCloudSpell`: Under a `geyser` section, you can use `water-blocks` (Integer) and `burst-impulse` (Float).
+    - To the `effectlib` effects: `geyserWaterBlocks` (Integer) and `geyserBurstImpulse` (Float).
 
 
 
@@ -160,3 +184,7 @@
 - Fixed an issue with `ImbueSpell` failing to accept items without any item components.
 - Fixed an issue with `LevitateSpell` not toggling off active levitation when cast as a sub-spell.
 - Fixed issue [#1070](https://github.com/TheComputerGeek2/MagicSpells/issues/1070) where the `meta_absorption` meta variable did not update the `max_absorption` attribute introduced in `1.20.2` before setting absorption, causing the value to be clamped down to the existing max absorption, which is `0` by default.
+- Fixed an issue with `meta_experience_points` not accepting float values, but only integer values, while its acceptable value range is `0.0` to `1.0`.
+- Fixed an issue with the `switch` expression function by EvalEx failing to compare numeric values properly.
+- The `attributedefault` modifier condition now properly checks against the default attributes of the target entity type, not the server's default attributes.
+- Fixed an issue with `ParticleCloudSpell` failing when the `trail` and `vibration` particles were used. `trail` now has new options to configure the particle appearance. The way `vibration` plays in the particle cloud makes less sense to be available in the spell, so the spell plays the default potion particles instead.

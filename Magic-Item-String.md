@@ -11,7 +11,8 @@
 | `amount` | Amount of the item. | Integer | `stone_sword{amount:2}` |
 | `durability` | Durability of the item. | Integer | `stone_sword{durability:10}` |
 | `repair-cost` | Repair penalty | Integer | `stone_sword{repair_cost:10}` |
-| `custom-model-data` | Custom model data of the item. | Integer | `stone_sword{customModelData:20}` |
+| `custom-model-data` | Custom model data of the item. | Integer | `stone_sword{custom-model-data:20}` |
+| `item-model` | **Since 4.0 Beta 19.** Identifier referencing the item model. Referencing a nonexistant model causes the missing model (purple/black) to render. | [Identifier](https://minecraft.wiki/w/Identifier) | `stone_sword{item-model:"magicspells:my_model"}` |
 | `power` | Sets the approximate power of the firework. Each level of power is half a second of flight time. It should be `[0, 127]`. | Integer | `firework_rocket{power:1}` |
 | `firework-effect` | Follows strict format: `fireworkType hasTrail hasFlicker colors fadeColors`. `fireworkType` must be one of [these](https://jasperlorelai.eu/paperdocs/-/org/bukkit/FireworkEffect.Type.html). `hasTrail` & `hasFlicker` must be either `true` or `false`. `colors` must be hex colors (without the `#` character), and you can list multiple separated by `,`. `fadeColors` follows the same format as `colors`, but it is optional unlike all other options. | String | `firework_rocket{firework_effect:"ball true true ff0000,ffffff,0000ff"}` |
 | `firework-effects` | Same as above, but in list form. | String list | `firework_rocket{firework_effects:["ball true true ff0000,ffffff,0000ff", "ball true true 000000"]}` |

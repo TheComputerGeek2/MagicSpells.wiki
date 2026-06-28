@@ -91,6 +91,7 @@
 * [`VariableCastSpell`](VariableCastSpell)
 * [`VelocitySpell`](VelocitySpell)
 * [`WallSpell`](WallSpell)
+* [`WeatherSpell`](WeatherSpell)
 
 #### [Back To Top](#table-of-contents)
 

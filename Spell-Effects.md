@@ -148,6 +148,7 @@ These options extend [Buff position options](#buff-position-specific-options).
 * `dragondeath` - Creates the visual of an ender dragon death.
 * `ender` - Plays the effect when an eye of ender is broken.
 * [`entity`](Entity-Effect)
+* [`experience`](Experience-Effect)
 * `explosion` - Creates a small explosion.
 * [`fireworks`](Firework-Effect)
 * [`gametestaddmarker`](Game-Test-Add-Marker-Effect)

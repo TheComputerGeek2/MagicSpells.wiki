@@ -46,14 +46,31 @@ Targeted Spell that creates a particle cloud at the target location, applying po
 
 ## Particle-specific options:
 
+### `Trail`:
+
+> [!NOTE]
+> Since 4.0 Beta 19.
+
+Used by particles: `trail`
+
+The following options should be under a `trail` section.
+
+| Option | Type | Default |
+|:-------|:----:|:-------:|
+| `color` | [Color](Other-Data-Types#color) |  |
+| `duration` | Integer |  |
+| `target-offset` | [Vector](Other-Data-Types#vector) | `0,0,0` |
+| `target-relative-offset` | [Vector](Other-Data-Types#vector) | `0,0,0` |
+
+
 ### `DustOptions`:
 
 Used by particles: `dust`
 
-| Option | Type | Default | Supports expressions |
-|:-------|:----:|:-------:|:--------------------:|
-| `size` | Float | `1` | `true` |
-| `dust-color` | [Color](Other-Data-Types#color) | `"#FF0000"` | `true` |
+| Option | Type | Default |
+|:-------|:----:|:-------:|
+| `size` | Float | `1` |
+| `dust-color` | [Color](Other-Data-Types#color) | `"#FF0000"` |
 
 
 ### `DustTransition`:
@@ -79,10 +96,39 @@ Options under a `dust-transition` section.
 
 Used by particles: `effect`, `instant_effect`
 
-| Option | Type | Supports expressions |
-|:-------|:----:|:--------------------:|
+| Option | Type |
+|:-------|:----:|
 | `power` | Float | `true` |
-| `color` | [Color](Other-Data-Types#color) | `true` |
+| `color` | [Color](Other-Data-Types#color) |
+
+
+### `Geyser`:
+
+> [!NOTE]
+> **Since 4.0 Beta 19.**
+
+Used by particles: `geyser`, `geyser_plume`
+
+Options under a `geyser` section.
+
+| Option | Type |
+|:-------|:----:|
+| `water-blocks` | Integer |
+
+
+### `GeyserBase`:
+
+> [!NOTE]
+> **Since 4.0 Beta 19.**
+
+Used by particles: `geyser_base`, `geyser_poof`
+
+Options under a `geyser` section.
+
+| Option | Type |
+|:-------|:----:|
+| `water-blocks` | Integer |
+| `burst-impulse` | Float |
 
 
 ### `ItemStack`:

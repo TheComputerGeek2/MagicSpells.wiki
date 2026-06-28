@@ -126,6 +126,35 @@ Used by particles: `effect`, `instant_effect`
 | `color` | [Color](Other-Data-Types#color) | `true` |
 
 
+### `Geyser`:
+
+> [!NOTE]
+> **Since 4.0 Beta 19.**
+
+Used by particles: `geyser`, `geyser_plume`
+
+Options under a `geyser` section.
+
+| Option | Type |
+|:-------|:----:|
+| `water-blocks` | Integer |
+
+
+### `GeyserBase`:
+
+> [!NOTE]
+> **Since 4.0 Beta 19.**
+
+Used by particles: `geyser_base`, `geyser_poof`
+
+Options under a `geyser` section.
+
+| Option | Type |
+|:-------|:----:|
+| `water-blocks` | Integer |
+| `burst-impulse` | Float |
+
+
 ### `ItemStack`:
 
 Used by particles: `item`

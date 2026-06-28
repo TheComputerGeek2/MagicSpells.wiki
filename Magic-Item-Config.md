@@ -75,6 +75,7 @@ When options specify a format, arguments indicated with angle brackets (`<>`) ar
 | `lore` |  | [Formatted Text](Expression#formatted-text) List |  |
 | `enchants` | List of enchantment lines in the format: <code>[(enchantment)](Registry#enchantments) (level)</code>. | String List |  |
 | `custom-model-data` | The item's custom model data. | Integer | `0` |
+| `item-model` | **Since 4.0 Beta 19.** Identifier referencing the item model. Referencing a nonexistant model causes the missing model (purple/black) to render. | [Identifier](https://minecraft.wiki/w/Identifier) |  |
 | `hide-tooltip` | **Since `1.21` this does not work. We don't have an alternative yet.** Hide extra [item tooltip](https://minecraft.wiki/w/Tooltip#Item_tooltips) information. | Boolean | `false` |
 | `fake-glint` | Applies a fake enchantment glint to the item if it has no enchantments. | Boolean | `false` |
 | `repair-cost` | The item's repair cost. | Integer | `0` |

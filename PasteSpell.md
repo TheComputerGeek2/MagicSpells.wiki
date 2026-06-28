@@ -32,8 +32,10 @@ Targeted Spell that pastes a WorldEdit schematic at the target location. Create 
 | `y-offset` | Modifies the start height location. | Integer | `0` | `true` |
 | `undo-delay` | Delay before removing the schematic. | Integer | `0` | `true` |
 | `paste-air` | Should the schematic paste air? | Boolean | `false` | `true` |
+| `paste-structure-void` | **Since 4.0 Beta 19.** Should the schematic paste `structure_void`? | Boolean | `true` | `true` |
 | `remove-paste` | Should the schematic be removed on server stop/reload? | Boolean | `true` | `true` |
 | `paste-at-caster` | Should the schematic be pasted at the caster's location? | Boolean | `false` | `true` |
+| `prevent-overwrite` | **Since 4.0 Beta 19.** When unspecified or empty, all blocks are overwritten like usual. When `true`, after filtering out `paste-air` & `paste-structure-void`, this option will prevent the paste from succeeding if a schematic block overrides any block in the world. When a Predicate, it only prevents overwriting of blocks that match the predicate. For example, you can allow the replacement of blocks that have the [`#replaceable`](https://minecraft.wiki/w/Block_tag_(Java_Edition)#replaceable) tag (plants, liquids, water, etc. - **but also `light` blocks**). But you can easily prevent extra blocks with the predicate, like `light`, `barrier`, `bedrock`, etc.</br></br>For example: `"!#replaceable && (light && bedrock && barrier)"` | `true` (for all blocks) or [Predicate](Other-Data-Types#predicate) of [Material](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html) (exclusively block types) | `false` |
 
 
 
