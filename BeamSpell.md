@@ -54,11 +54,11 @@ A ranged mechanic that shoots in a line that travels instantly to its end destin
 | `beam-horizontal-spread` | Effectively the opposite of horizontal accuracy. A higher number means less accuracy. (overrides `beam-spread`) | Float | `0` | `true` |
 | `change-pitch` | Whether to change the start location's pitch. | Boolean | `true` | `true` |
 | `stop-on-hit-entity` | Should the beam stop itself when it hits an entity? | Boolean | `false` | `true` |
-| `stop-on-hit-ground` | Should the beam stop itself when it hits the ground? | Boolean | `false` | `true` |
+| `stop-on-hit-ground` | Defines if the beam should stop itself when it hits the ground (see [block transparency](Spell-Configuration#block-target)). | Boolean | `false` | `true` |
 | `spell` | [Sub-spell](Spell-chaining#sub-spells) cast on hit. | String |  | `false` |
 | `spell-on-end` | [Sub-spell](Spell-chaining#sub-spells) cast on beam's end position. | String |  | `false` |
 | `spell-on-travel` | [Sub-spell](Spell-chaining#sub-spells) cast on each block along the beam's length | String |  | `false` |
-| `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) cast when the beam hits ground. | String |  | `false` |
+| `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) cast when the beam hits ground (see [block transparency](Spell-Configuration#block-target)). | String |  | `false` |
 | `spell-on-entity-location` | [Sub-spell](Spell-chaining#sub-spells) to cast when the beam hits a target, firing at the location where the beam hits the entity. For example, if the beam hits the head of a zombie, the spell provided will be cast at the zombie's head. It must be a targeted spell that can hit the ground. | String |  | `false` |
 
 

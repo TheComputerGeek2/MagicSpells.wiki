@@ -24,7 +24,7 @@ spell-class: ".targeted.AreaEffectSpell"
 
 # Description:
 
-The 'Area of Effect' spell is used for converting or applying all spells listed in its string to an area defined and limited by its configuration options.
+Used for casting spells on an Area Of Effect.
 
 
 
@@ -46,7 +46,7 @@ The 'Area of Effect' spell is used for converting or applying all spells listed 
 | `use-proximity` | Defines if the AOE should select targets by proximity. This is only useful if you have defined `max-targets`. | Boolean | `false` | `true` |
 | `ignore-radius` | **Since 4.0 Beta 13.** When `true`, it makes the AOE target all entities in all worlds instead of having a radius constraint. Use other options to limit the target list, including `target-modifiers` like usual. | Boolean | `false` | `true` | 
 | `reverse-proximity` | Defines reverse proximity, if `use-proximity` is enabled. This makes the AOE look for further away targets instead. | Boolean | `false` | `true` |
-| `point-blank` | While set to true, when cast the start location of the AOE will be the caster's location. When it's set to false, the AOE center will be the block the caster pointed at while casting the spell. | Boolean | `true` | `true` |
+| `point-blank` | When `true`, the spell will be cast on the caster's location. When `false`, the spell will be cast on the [targeted block](Spell-Configuration#block-target). | Boolean | `true` | `true` |
 | `fail-if-no-targets` | If set to false, if the AOE fails to find targets, it won't play any effects specified on it. | Boolean | `true` | `true` |
 | `pass-targeting` | When `false`, sub-spells will recheck their individual `can-target` lists. | Boolean | `false` | `true` |
 | `spell-source-in-center` | If `point-blank` is set to false and this to true, it will attempt to make the source of all targeted spells the center of the AOE. For example, if the AOE casts a HomingMissileSpell, the missile will spawn in the center of the AOE. | Boolean | `false` | `true` |

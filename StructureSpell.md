@@ -39,4 +39,4 @@ Capable of placing Minecraft structures in the world. You can use built-in struc
 | `include-entities` |  | Boolean | `true` |
 | `relative-offset` |  | [Vector](Other-Data-Types#vector) |  |
 | `absolute-offset` |  | [Vector](Other-Data-Types#vector) |  |
-| `point-blank` |  | Boolean | `false` |
+| `point-blank` | When `true`, the spell will be cast on the caster's location. When `false`, the spell will be cast on the [targeted block](Spell-Configuration#block-target). | Boolean | `false` |

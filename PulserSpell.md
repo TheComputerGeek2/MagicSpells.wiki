@@ -25,7 +25,7 @@ spell-class: ".targeted.PulserSpell"
 
 # Description:
 
-A targeted spell creates a block at the targeted location, which then casts spells.
+A targeted spell creates a block at the [targeted location](Spell-Configuration#block-target), which then casts spells.
 
 
 

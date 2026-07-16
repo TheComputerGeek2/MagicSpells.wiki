@@ -18,7 +18,7 @@ spell-class: ".instant.WallSpell"
 
 # Description:
 
-A spell used to create walls.
+A spell used to create walls. The spell determines that a wall can be made if the only blocks within `range` are [transparent blocks](Spell-Configuration#block-transparency).
 
 
 

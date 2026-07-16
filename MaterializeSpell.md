@@ -25,7 +25,7 @@ spell-class: ".targeted.MaterializeSpell"
 
 # Description:
 
-Materialize a block or pattern of blocks.
+Materialize a block or pattern of blocks at the [targeted location](Spell-Configuration#block-target).
 
 
 

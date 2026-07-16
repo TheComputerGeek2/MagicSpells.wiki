@@ -8,8 +8,7 @@ spell-class: ".targeted.VinesSpell"
 
 # Description:
 
-A targeted spell that makes vines grow on the targeted block.
-
+A targeted spell that makes vines grow on the [targeted block](Spell-Configuration#block-target).
 
 
 # Configuration:

@@ -25,7 +25,7 @@ spell-class: ".targeted.VolleySpell"
 
 # Description:
 
-A targeted spell that shoots a large number of arrows at a targeted block.
+A targeted spell that shoots a large number of arrows at a [targeted block](Spell-Configuration#block-target).
 
 
 

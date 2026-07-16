@@ -38,8 +38,8 @@ Targeted Spell that creates a particle cloud at the target location, applying po
 | `radius-on-use` | Defines the amount the radius changes upon applying the effect. Normally negative. | Float | `0` | `true` |
 | `radius-per-tick` | Defines the amount the radius changes per tick. Normally negative. | Float | `0` | `true` |
 | `use-gravity` | Defines whether the cloud should respect gravity. | Boolean | `false` | `true` |
-| `can-target-entities` | Defines whether this spell, when cast directly, should only spawn on a targeted entity. This is checked before `can-target-location`. | Boolean | `true` | `true` |
-| `can-target-location` | Defines whether this spell, when cast directly, should only spawn on a targeted location. This is checked after `can-target-entities`. | Boolean | `true` | `true` |
+| `can-target-entities` | Defines whether the spell should only spawn on a targeted entity. This is checked before `can-target-location`. | Boolean | `true` | `true` |
+| `can-target-location` | Defines whether this spell should only spawn on a [targeted location](Spell-Configuration#block-target). This is checked after `can-target-entities`. | Boolean | `true` | `true` |
 | **Before 4.0 Beta 17**:<br/>`potion-effects` | String list of potion effects, each following the format: `potion duration amplifier ambient particles icon`.<br>- `potion`: [potion type](Registry#potion-effect-type)<br>- `duration`: integer defining server tick duration<br>- `amplifier`: integer<br>- `ambient`: boolean<br>- `particles`: boolean<br>- `icon`: boolean | String List |  | `false` |
 | **Since 4.0 Beta 17**:<br/>`potion-effects` |  | [[Potion Effect List]] |  | `true` |
 

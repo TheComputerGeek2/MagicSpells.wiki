@@ -25,7 +25,7 @@ spell-class: ".targeted.DestroySpell"
 
 # Description:
 
-Targeted spell. This spell causes major destruction at the target location by throwing blocks into the air. If you are concerned about players destroying your world, do NOT use this spell. This spell does NOT obey plugin restrictions such as WorldGuard. Again, this spell is VERY, VERY DESTRUCTIVE. Use at your own risk.
+This spell causes major destruction at the [targeted location](Spell-Configuration#block-target) by throwing blocks into the air. If you are concerned about players destroying your world, do NOT use this spell. This spell does NOT obey plugin restrictions such as WorldGuard.
 
 
 

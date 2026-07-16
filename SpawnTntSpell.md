@@ -26,7 +26,7 @@ spell-class: ".targeted.SpawnTntSpell"
 
 # Description:
 
-A targeted spell that spawns TNT at the target location.
+A targeted spell that spawns TNT at the [targeted location](Spell-Configuration#block-target).
 
 
 

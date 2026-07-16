@@ -18,7 +18,7 @@ spell-class: ".targeted.TransmuteSpell"
 
 # Description:
 
-A targeted spell that sets the targeted block to another material.
+A targeted spell that sets the [targeted block](Spell-Configuration#block-target) to another material.
 
 
 

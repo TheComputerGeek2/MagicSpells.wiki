@@ -18,7 +18,7 @@ spell-class: ".targeted.ExplodeSpell"
 
 # Description:
 
-Targeted Spell. Creates an explosion at the targeted location.
+This spell creates an explosion at the [targeted block](Spell-Configuration#block-target).
 
 
 

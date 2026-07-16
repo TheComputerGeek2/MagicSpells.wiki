@@ -18,7 +18,7 @@ spell-class: ".targeted.SpawnEntitySpell"
 
 # Description:
 
-Spawns an entity at the targeted location.
+Spawns an entity at the [targeted block](Spell-Configuration#block-target).
 
 
 

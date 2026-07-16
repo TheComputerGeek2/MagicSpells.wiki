@@ -18,7 +18,7 @@ spell-class: ".targeted.BlinkSpell"
 
 # Description:
 
-Warps to targeted block.
+Teleports the caster to the [targeted block](Spell-Configuration#block-target).
 
 
 

@@ -24,7 +24,7 @@ spell-class: ".targeted.ForcebombSpell"
 
 # Description:
 
-A targeted spell that causes a knock-back effect at the targeted location.
+A targeted spell that causes a knock-back effect at the [targeted block](Spell-Configuration#block-target).
 
 
 

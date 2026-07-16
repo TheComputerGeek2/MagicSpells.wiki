@@ -18,7 +18,7 @@ spell-class: ".targeted.BuildSpell"
 
 # Description:
 
-Targeted location spell that allows a player to build blocks from a distance, using blocks from a configurable location in their inventory (the first hotbar slot by default).
+[Targeted location](Spell-Configuration#block-target) spell that allows a player to build blocks from a distance, using blocks from a configurable location in their inventory (the first hotbar slot by default).
 
 
 

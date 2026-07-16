@@ -24,7 +24,7 @@ spell-class: ".targeted.TreeSpell"
 
 # Description:
 
-A targeted spell that makes a tree grow at the targeted location.
+A targeted spell that makes a tree grow at the [targeted location](Spell-Configuration#block-target).
 
 
 

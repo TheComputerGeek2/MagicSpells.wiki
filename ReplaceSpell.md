@@ -41,7 +41,7 @@ A targeted spell - replaces the targeted block.
 | `radius-horiz` | Horizontal radius of the spell. | Integer | `1` | `true` |
 | `duration` | Duration of the block replacement. | Integer | `0` | `true` |
 | `resolve-duration-per-block` | **Since 4.0 Beta 13.** Defines expression evaluation behaviour. | Boolean | `false` | `true` |
-| `point-blank` | Should it target blocks at the caster's location? | Boolean | `false` | `true` |
+| `point-blank` | When `true`, the spell will be cast on the caster's location. When `false`, the spell will be cast on the [targeted block](Spell-Configuration#block-target). | Boolean | `false` | `true` |
 | `check-plugins` | Let plugins recognise the modification of this block by the player. | Boolean | `true` | `true` |
 | `apply-physics` | **Since 4.0 Beta 17.** Defines whether to make the summoned block use normal physics. (Sand and gravel would fall, sugar cane would require sand/grass and water, etc.) | Boolean | `true` | `true` |
 | `replace-random` | Should it replace blocks with random blocks from replace-with? | Boolean | `true` | `true` |

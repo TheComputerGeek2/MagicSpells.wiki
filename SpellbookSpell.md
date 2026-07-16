@@ -14,7 +14,7 @@ spell-class: ".command.SpellbookSpell"
 
 # Description:
 
-This spell creates a SpellBook block at the block the caster is looking at which teaches players which right-click a specific spell. You can pass a spell to be bound to the block using [the cast command](Commands#ms-cast-self) or [subspell `args`](Cast-arguments#args). You can also optionally pass the number of uses this SpellBook provides. If none are passed, `default-uses` are used for that amount. Uses may be a negative number to specify infinite uses.
+This spell creates a SpellBook block at the [targeted block](Spell-Configuration#block-target). The "Spell Book" block teaches players which right-click it a specific spell. You can pass a spell to be bound to the block using [the cast command](Commands#ms-cast-self) or [subspell `args`](Cast-arguments#args). You can also optionally pass the number of uses this SpellBook provides. If none are passed, `default-uses` are used for that amount. Uses may be a negative number to specify infinite uses.
 
 A created SpellBook block can only be destroyed by opped players or players with the `magicspells.advanced.spellbook` permission (nobody has it by default).
 

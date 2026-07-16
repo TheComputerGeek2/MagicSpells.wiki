@@ -40,7 +40,7 @@ Creates an expanding block nova, which casts spells on its path.
 | `expanding-radius-change` | Defines how big should each wave be, in blocks. | Integer | `1` | `true` |
 | `visible-range` | Visible range of the nova. | Double | `20` | `true` |
 | `fake-blocks` | **Since 4.0 Beta 18.** If set to `false`, real blocks will be placed instead of "packet" blocks that disappear when right-clicked. | Boolean | `true` | `true` |
-| `point-blank` | If set to `true`, the start location will be set to the caster's current location. | Boolean | `true` | `true` |
+| `point-blank` | When `true`, the spell will be cast on the caster's location. When `false`, the spell will be cast on the [targeted block](Spell-Configuration#block-target). | Boolean | `true` | `true` |
 | `circle-shape` | If set to `true`, nova will form a circle, if set to false, a square. | Boolean | `false` | `true` |
 | `remove-previous-blocks` | Whether it should remove the previous wave of blocks. | Boolean | `true` | `true` |
 

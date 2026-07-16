@@ -43,8 +43,11 @@ spell-class: ".targeted.ProjectileModifySpell"
 | `vertical-radius` | Vertical hit radius for the spell. | Double | `5` | `true` |
 | `horizontal-radius` | Horizontal hit radius for the spell. | Double | `10` | `true` |
 | `max-targets` | Max targets for the spell. | Integer | `0` | `true` |
-| `point-blank` | While set to true, when cast the start location of the spell will be the caster's location. When it's set to false, the spell center will be the block the caster was pointing at while casting the spell. | Boolean | `true` | `true` |
+| `point-blank` | When `true`, the spell will be cast on the caster's location. When `false`, the spell will be cast on the [targeted block](Spell-Configuration#block-target). | Boolean | `true` | `true` |
 | `claim-projectiles` | Should only the projectiles owned by the caster be used? | Boolean | `false` | `true` |
+
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
 | `projectile-velocity` | Modifies the velocity (its current velocity is multiplied by the set amount). | Float | `1` | `true` |
 | `projectile-acceleration` | Modifies `projectile-acceleration`. | Integer | `0` | `true` |
 | `projectile-acceleration-delay` | Modifies `projectile-acceleration-delay`. | Float | `0` | `true` |

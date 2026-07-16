@@ -18,7 +18,7 @@ spell-class: ".targeted.LightningSpell"
 
 # Description:
 
-A targeted spell that casts a lightning strike on the targeted block or player.
+A targeted spell that casts a lightning strike on the targeted entity (if `require-entity-target` is `true`) or [targeted block](Spell-Configuration#block-target).
 
 
 

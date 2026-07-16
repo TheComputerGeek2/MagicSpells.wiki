@@ -18,7 +18,7 @@ spell-class: ".targeted.OffsetLocationSpell"
 
 # Description:
 
-A targeted spell that casts other targeted spells at an offset.
+A targeted spell that casts other targeted spells at an offset. If no entity is found as target, the spell will be cast at the [targeted block](Spell-Configuration#block-target). You can force a block to be targeted by using `can-target: arrow` (since non-living entities cannot be targeted).
 
 
 

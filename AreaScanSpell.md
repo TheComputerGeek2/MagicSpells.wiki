@@ -40,7 +40,7 @@ Capable of searching for blocks within a certain radius and casting spells on th
 | `shape` | Shape of the scan. Supported options are `box`, `x_cylinder`, `y_cylinder`, `z_cylinder`, and `ellipsoid`. | String | `"box"` | `true` |
 | `x-variable`, `y-variable` & `z-variable` | If a block is successfully found, its coordinates are saved to the variables specified in these options. This occurs before `location-modifiers` is checked for the block. | String |  | `true` |
 | `spell` | Defines a sub-spell to cast when a block is successfully found. **Since 4.0 Beta 14** if the sub-spell supports targeting a location, the block found is supplied as the target. | String |  | `false` |
-| `point-blank` | When true, the caster's location is targeted instead. | Boolean | `false` | `true` |
+| `point-blank` | When `true`, the spell will be cast on the caster's location. When `false`, the spell will be cast on the [targeted block](Spell-Configuration#block-target). | Boolean | `false` | `true` |
 | `block-coords` | The blocks scanned when casting the spell are reached by applying an offset to the origin location of the spell. When `block-coords: true`, the origin's coordinates are modified to be block coordinates, eliminating the fractional component of the coordinates. | Boolean | `false` | `true` |
 | `fail-if-not-found` |  | Boolean | `true` | `true` |
 | `power-affects-radius` |  | Boolean | `true` | `true` |

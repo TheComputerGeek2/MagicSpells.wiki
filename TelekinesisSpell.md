@@ -18,7 +18,7 @@ spell-class: ".targeted.TelekinesisSpell"
 
 # Description:
 
-A targeted spell that allows you to manipulate levers, pressure plates and buttons.
+A targeted spell that allows you to manipulate levers, pressure plates and buttons (see [targeted block](Spell-Configuration#block-target) options).
 
 
 

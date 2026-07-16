@@ -18,7 +18,7 @@ spell-class: ".targeted.ZapSpell"
 
 # Description:
 
-A targeted spell that instantly breaks the block the caster is looking at.
+A targeted spell that instantly breaks the [targeted block](Spell-Configuration#block-target).
 
 
 

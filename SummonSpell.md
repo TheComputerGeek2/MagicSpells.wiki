@@ -24,7 +24,7 @@ spell-class: ".targeted.SummonSpell"
 
 # Description:
 
-This spell teleports players. If spell cast arguments are passed either with [the cast command](Commands#ms-cast-self) or [subspell `args`](Cast-arguments#args), the player whose username is passed as the first argument will be teleported to the caster. If no arguments are passed, then the caster has to target a sign block with the username of a player that should be teleported to the sign.
+This spell teleports players. If spell cast arguments are passed either with [the cast command](Commands#ms-cast-self) or [subspell `args`](Cast-arguments#args), the player whose username is passed as the first argument will be teleported to the caster. If no arguments are passed, then the caster has to [target a sign block](Spell-Configuration#block-target) with the username of a player that should be teleported to the sign.
 
 
 

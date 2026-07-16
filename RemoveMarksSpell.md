@@ -30,7 +30,7 @@ A targeted spell that removes marks near a targeted location.
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `radius` | Radius of the spell. | Float | `10` | `true` |
 | `power-affects-radius` | **Since 4.0 Beta 13.** | Boolean | `true` | `true` |
-| `point-blank` | Should the spell search for marks at the caster's location? | Boolean | `false` | `true` |
+| `point-blank` | When `true`, the spell will be cast on the caster's location. When `false`, the spell will be cast on the [targeted block](Spell-Configuration#block-target). | Boolean | `false` | `true` |
 | `mark-spell` | Internal name of the mark spell. | String |  | `false` |
 
 

@@ -59,12 +59,12 @@ A targeted spell that creates an orbit rotating around the target.
 | `horiz-expand-radius` | Defines how much to expand the orbit radius horizontally. (requires `horiz-expand-delay`) | Float | `0` | `true` |
 | `seconds-per-revolution` | Defines how many seconds it takes the orbit to make a full circle.<br><br>**Since 4.0 Beta 14** this may be `0` to create stationary orbits. It is also now rounded to the nearest `tick-interval / 20` ticks. For example, with `tick-interval: 1`, `0.06` is rounded to `0.05`; with `tick-interval: 10`, `5.7` is rounded to `5.5`. | Float | `3` | `true` |
 | `stop-on-hit-entity` | Defines if the orbit should disappear when it hits an entity. | Boolean | `false` | `true` |
-| `stop-on-hit-ground` | Defines if the orbit should disappear when it hits the ground. | Boolean | `false` | `true` |
+| `stop-on-hit-ground` | Defines if the orbit should disappear when it hits the ground (see [block transparency](Spell-Configuration#block-target)). | Boolean | `false` | `true` |
 | `counter-clockwise` | Defines if the orbit should rotate in a reverse way. | Boolean | `false` | `true` |
-| `require-entity-target` | Defines if the orbit should rotate around an entity target. | Boolean | `true` | `true` |
+| `require-entity-target` | Defines if the orbit should rotate around an entity target. When `false`, a the orbit will [target a block](Spell-Configuration#block-target) instead. | Boolean | `true` | `true` |
 | `interactions` | **Since 4.0 Beta 14.** Interactions define what happens when this orbit collides with another. | [[Projectile Interaction]] List |  | `false` |
 | `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast at the orbit location. | String |  | `false` |
-| `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) to cast at the orbit location when it hits the ground. | String |  | `false` |
+| `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) to cast at the orbit location when it hits the ground (determined by [Block Transparency](Spell-Configuration#block-transparency)). | String |  | `false` |
 | `spell-on-hit-entity` | [Sub-spell](Spell-chaining#sub-spells) to cast at the entity target. | String |  | `false` |
 
 

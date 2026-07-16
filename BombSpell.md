@@ -25,7 +25,7 @@ spell-class: ".targeted.BombSpell"
 
 # Description:
 
-Spawns a block which disappears after a delay, casting a spell at its location.
+Spawns a block at the [targeted location](Spell-Configuration#block-target) which disappears after a delay, casting a spell at its location.
 
 
 

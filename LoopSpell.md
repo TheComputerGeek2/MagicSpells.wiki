@@ -40,7 +40,7 @@ The LoopSpell allows for the caster to repeatedly cast spells at either a target
 | `iterations` | Defines how many total iterations the loop will do. If less than or equal to 0, the loop will last indefinitely unless duration is specified. | Integer | `0` | `true` |
 | `y-offset` | Vertical offset when casting at a location | Double | `0` | `true` |
 | `targeted` | If `true`, depending on `require-entity-target` and `point-blank`, the loop will target an entity or location. If `false`, spells will be cast without an entity or location target. | Boolean | `true` | `true` |
-| `point-blank` | If `true` and `require-entity-target: false`, the loop will target the initial location of the caster. | Boolean | `false` | `true` |
+| `point-blank` | When `true` and `require-entity-target: false`, the spell will be cast on the caster's location. When `false`, the spell will be cast on the [targeted block](Spell-Configuration#block-target). | Boolean | `false` | `true` |
 | `stop-on-fail` | If `true`, if a spell fails to cast, the loop will stop. | Boolean | `false` | `true` |
 | `only-count-on-success` | If `true`, an iteration of the loop only counts towards `iterations` if all of the subspells in `spells` succeed. | Boolean | `false` | `true` |
 | `pass-targeting` | When `false`, sub-spells will recheck their individual `can-target` lists. | Boolean | `true` | `true` |

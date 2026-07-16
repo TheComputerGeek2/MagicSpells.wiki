@@ -60,10 +60,10 @@ A ranged mechanic shoots in a line that travels instantly to its end destination
 | `use-hp-fix` | Whether to use the hp fix. | Boolean | `false` | `true` |
 | `change-pitch` | Whether to change the start location's pitch. | Boolean | `true` | `true` |
 | `stop-on-hit-entity` | Should the beam stop itself when it hits an entity? | Boolean | `false` | `true` |
-| `stop-on-hit-ground` | Should the beam stop itself when it hits the ground? | Boolean | `false` | `true` |
+| `stop-on-hit-ground` | Defines whether the beam should stop itself when it hits the ground (see [block transparency](Spell-Configuration#block-target)). | Boolean | `false` | `true` |
 | `spell` | [Sub-spell](Spell-chaining#sub-spells) cast on hit. | String |  | `false` |
 | `spell-on-end` | [Sub-spell](Spell-chaining#sub-spells) cast on beam's end position. | String |  | `false` |
-| `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) cast when the beam hits the ground. | String |  | `false` |
+| `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) cast when the beam hits the ground (see [block transparency](Spell-Configuration#block-target)). | String |  | `false` |
 
 
 

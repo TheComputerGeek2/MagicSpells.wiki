@@ -25,7 +25,7 @@ spell-class: ".targeted.TotemSpell"
 
 # Description:
 
-Totem spell spawns an armor stand which can pulse spells.
+Totem spell spawns an armor stand on a [targeted block](Spell-Configuration#block-target), which can pulse spells.
 
 
 

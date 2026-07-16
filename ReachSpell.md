@@ -19,7 +19,7 @@ This spell can only be cast by/on players.
 
 # Description:
 
-A buff spell that lets the player place and (instantly) destroy blocks.
+A buff spell that lets the player place and (instantly) destroy [targeted blocks](Spell-Configuration#block-target).
 
 
 

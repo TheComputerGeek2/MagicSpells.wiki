@@ -34,7 +34,7 @@ Targeted Spell. Make crops grow around the target location.
 | `power-affects-radius` | **Since 4.0 Beta 13.** | Boolean | `true` |
 | `growth` | Growth value. | Integer | `1` |
 | `resolve-growth-per-crop` | **Since 4.0 Beta 13** Defines expression evaluation behaviour. | Boolean | `false` |
-| `targeted` | If set to false, the growth location will be set to the player's current location. | Boolean | `false` |
+| `targeted` | If `false`, the growth location will be set to the player's current location. If `true`, the spell will look for a [targeted block](Spell-Configuration#block-target). | Boolean | `false` |
 | `grow-wart` | Whether the spell should grow warts. | Boolean | `false` |
 | `grow-wheat` | Whether the spell should grow wheat. | Boolean | `true` |
 | `grow-carrots` | Whether the spell should grow carrots. | Boolean | `true` |

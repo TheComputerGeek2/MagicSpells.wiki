@@ -142,12 +142,9 @@ example_spell:
 | `min-range` | Minimal range required for the targeting handler defined in block distance. | Integer | `0` | `true` |
 | `range` | Same as above but it defines the maximal range. | Integer | `20` | `true` |
 | `spell-power-affects-range` | Defines if the range is affected by Spell Power. | Boolean | `false` | `true` |
-| `obey-los` | Defines whether the target handler should obey the caster's line of sight. | Boolean | `true` | `false` |
+| `obey-los` | Defines whether the target handler should obey the caster's line of sight. **Since 4.0 Beta 14**, this relies on accurate block collision boxes, and [transparent blocks](Spell-Configuration#block-target). | Boolean | `true` | `false` |
 | `can-target` | Overrides `target-players` and `target-non-players`. Follows [valid target list](Valid-Target-List#mixed) format. | String List or String |  | `false` |
-| `los-transparent-blocks` | A list of blocks ([Material](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html)) that count as "transparent" in line-of-sight dependent spells, such as targeted spells. It also determines whether beam and particle projectiles (among others) will go through the blocks listed. | String List | Defined in `general.yml`. | `false` |
 | `los-ray-size` | **Since 4.0 Beta 14.** Determines the size of the ray used for checking the line of sight to entities when retrieving an entity target. | Double | Defined in `general.yml`. | `true` |
-| `los-ignore-passable-blocks` | **Since 4.0 Beta 14.** When `true`, passable blocks (blocks that do not have any colliding parts that stop movement) are ignored for entity/location targeting. For example, air and tall grass are passable. | Boolean | Defined in `general.yml`. | `true` |
-| `los-fluid-collision-mode` | **Since 4.0 Beta 14.** Determines whether or not fluids are collided with when retrieving entity/location targets. | [Fluid Collision Mode](https://jasperlorelai.eu/paperdocs/-/org/bukkit/FluidCollisionMode.html) | Defined in `general.yml`. | `true` |
 | `target-self` | This isn't checked as consistently, so use `can-target: self` instead. Forces the targeting handler to target the caster instead. | Boolean | `false` | `true` |
 | `target-players` | Overridden by `can-target`. Defines if the target handler should target players. | Boolean | `true` | `false` |
 | `target-non-players` | Overridden by `can-target`. Same as above for entities that aren't players. | Boolean | `true` | `false` |
@@ -159,6 +156,17 @@ example_spell:
 | `spell-on-fail` | [Sub-spell](Spell-chaining#sub-spells) to cast if the spell fails to cast (e.g. if it fails to find a target). | String |  | `false` |
 | `str-cast-target` | String to send to the target if the target is a player. | [Rich Text](Expression#rich-text) |  | `true` |
 | `str-no-target` | String to send to the caster if the target handler fails to find a valid target. | [Rich Text](Expression#rich-text) |  | `true` |
+
+
+### Block Target:
+
+When looking for a block target, along with other [targeting options](#targeting-options), the following options help configure which blocks the spell should skip over until a valid target block is found.
+
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `los-fluid-collision-mode` | **Since 4.0 Beta 14.** Determines whether or not fluids are collided with when retrieving entity/location targets. | [Fluid Collision Mode](https://jasperlorelai.eu/paperdocs/-/org/bukkit/FluidCollisionMode.html) | Defined in `general.yml`. (`always`) | `true` |
+| `los-ignore-passable-blocks` | **Since 4.0 Beta 14.** When `true`, passable blocks (blocks that do not have any colliding parts that stop movement) are ignored for entity/location targeting. For example, air and tall grass are passable. | Boolean | Defined in `general.yml`. (`true`) | `true` |
+| `los-transparent-blocks` | A list of blocks ([Material](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html)) that count as "transparent" in line-of-sight dependent spells, such as targeted spells. It also determines whether beam and particle projectiles (among others) will go through the blocks listed. | String List | Defined in `general.yml`. (Air) | `false` |
 
 
 
