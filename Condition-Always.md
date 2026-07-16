@@ -26,6 +26,6 @@ Passes always, just like `chance 100`, but without any extra processing and math
 
 
 
-## [Section Format](Modifiers#string-format-condition) Options:
+## [Section Format](Modifiers#section-format-condition
 
 (Unsupported for now.)

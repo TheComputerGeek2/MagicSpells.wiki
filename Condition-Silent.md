@@ -29,6 +29,6 @@ Checks if the target is silent (as in, cannot make noises due to the silent tag 
 
 
 
-## [Section Format](Modifiers#string-format-condition) Options:
+## [Section Format](Modifiers#section-format-condition
 
 (Unsupported for now.)

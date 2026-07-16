@@ -27,6 +27,6 @@ Passes if time at the entity's location or the targeted location is within the r
 
 
 
-## [Section Format](Modifiers#string-format-condition) Options:
+## [Section Format](Modifiers#section-format-condition
 
 (Unsupported for now.)

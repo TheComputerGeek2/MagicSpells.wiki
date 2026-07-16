@@ -26,6 +26,6 @@ Passes, if the top-level region the player is standing in, has the **state** fla
 
 
 
-## [Section Format](Modifiers#string-format-condition) Options:
+## [Section Format](Modifiers#section-format-condition
 
 (Unsupported for now.)

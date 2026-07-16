@@ -29,6 +29,6 @@ Check if this block is solid. Determined by Minecraft, typically a block a playe
 
 
 
-## [Section Format](Modifiers#string-format-condition) Options:
+## [Section Format](Modifiers#section-format-condition
 
 (Unsupported for now.)

@@ -26,6 +26,6 @@ Passes if the claim the player is in recognises them as its owner.
 
 
 
-## [Section Format](Modifiers#string-format-condition) Options:
+## [Section Format](Modifiers#section-format-condition
 
 (Unsupported for now.)

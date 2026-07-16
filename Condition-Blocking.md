@@ -26,6 +26,6 @@ Passes if the player is blocking with a shield.
 
 
 
-## [Section Format](Modifiers#string-format-condition) Options:
+## [Section Format](Modifiers#section-format-condition
 
 (Unsupported for now.)

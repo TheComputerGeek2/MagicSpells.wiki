@@ -24,6 +24,6 @@ Arguments:
 
 
 
-## [Section Format](Modifiers#string-format-condition) Options:
+## [Section Format](Modifiers#section-format-condition) Options:
 
 (Unsupported for now.)

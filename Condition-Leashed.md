@@ -29,6 +29,6 @@ Passes if the checked entity is leashed.
 
 
 
-## [Section Format](Modifiers#string-format-condition) Options:
+## [Section Format](Modifiers#section-format-condition
 
 (Unsupported for now.)

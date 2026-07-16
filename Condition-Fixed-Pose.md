@@ -29,6 +29,6 @@ Passes if the target has a fixed pose.
 
 
 
-## [Section Format](Modifiers#string-format-condition) Options:
+## [Section Format](Modifiers#section-format-condition
 
 (Unsupported for now.)

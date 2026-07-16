@@ -26,6 +26,6 @@ Passes if there's a storm at the entity's location or the targeted location.
 
 
 
-## [Section Format](Modifiers#string-format-condition) Options:
+## [Section Format](Modifiers#section-format-condition
 
 (Unsupported for now.)

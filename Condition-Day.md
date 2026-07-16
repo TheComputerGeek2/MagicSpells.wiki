@@ -26,6 +26,6 @@ Passes if time is greater than `0` and less than `13000`.
 
 
 
-## [Section Format](Modifiers#string-format-condition) Options:
+## [Section Format](Modifiers#section-format-condition
 
 (Unsupported for now.)
