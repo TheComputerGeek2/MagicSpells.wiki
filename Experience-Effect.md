@@ -5,7 +5,7 @@ effect: experience
 ```
 
 > [!IMPORTANT]
-> Introduced in 4.0 Beta 19.
+> **Since 4.0 Beta 19.**
 
 
 

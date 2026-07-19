@@ -170,6 +170,11 @@
 - Added options to configure the `26.2` geyser particles:
     - To the `particles` spell effect and the `ParticleCloudSpell`: Under a `geyser` section, you can use `water-blocks` (Integer) and `burst-impulse` (Float).
     - To the `effectlib` effects: `geyserWaterBlocks` (Integer) and `geyserBurstImpulse` (Float).
+- Added [`.targeted.PathfindToSpell`](http://github.com/TheComputerGeek2/MagicSpells/wiki/PathfindToSpell), a targeted entity spell, which prompts a Mob entity to pathfind and move to a position in the entity's world.
+- Added [`.targeted.SaveLocationSpell`](http://github.com/TheComputerGeek2/MagicSpells/wiki/SaveLocationSpell), a targeted location spell, which stores the location properties in optional variables.
+- Added [`.instant.DialogSpell`](https://github.com/TheComputerGeek2/MagicSpells/wiki/DialogSpell) capable of configuring and opening [vanilla dialog menus](https://minecraft.wiki/w/Dialog) for players.
+- Added `.targeted.CloseDialogSpell`, which closes a dialog and returns the target to the previous non-dialog or game menu screen.
+- Added [`.instant.AnvilInputSpell`](https://github.com/TheComputerGeek2/MagicSpells/wiki/AnvilInputSpell), which opens an anvil view for a player, then awaits for the user to submit input.
 
 
 
@@ -182,3 +187,4 @@
 - Fixed an issue with the `switch` expression function by EvalEx failing to compare numeric values properly.
 - The `attributedefault` modifier condition now properly checks against the default attributes of the target entity type, not the server's default attributes.
 - Fixed an issue with `ParticleCloudSpell` failing when the `trail` and `vibration` particles were used. `trail` now has new options to configure the particle appearance. The way `vibration` plays in the particle cloud makes less sense to be available in the spell, so the spell plays the default potion particles instead.
+- Fixed an issue where once all `charges` were depleted, you had to wait for the full cooldown because the true cooldown was set. Instead, the spell will only be "considered" on cooldown until the next recharge, while all charges are depleted.

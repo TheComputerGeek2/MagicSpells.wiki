@@ -18,7 +18,7 @@ spell-class: ".targeted.CloseInventorySpell"
 
 # Description:
 
-Closes the target's inventory or menu.
+Closes the player target's inventory or menu.
 
 
 

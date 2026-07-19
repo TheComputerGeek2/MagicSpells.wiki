@@ -22,7 +22,7 @@ Targeted Spell that pastes a WorldEdit schematic at the target location. Create 
 
 
 
-# Configuration:
+# Configuration:a
 
 **Since 4.0 Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
