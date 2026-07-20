@@ -134,3 +134,27 @@ proj_test:
             size: 1
             count: 25
 ```
+
+If you want to visualise if the projectile is doing hitbox checks often enough with its `hit-radius` size and velocity, you could use something like this:
+```yml
+hit-radius: 1.5
+intermediate-effects: 0
+# . . .
+special-effect-interval: 1
+effects:
+  - position: special
+    effect: entity
+    entity:
+      duration: 100
+      entity: block_display
+      block: glass
+      transformation:
+        left-rotation: "0,0,0,1"
+        right-rotation: "0,0,0,1"
+        translation: "0,0,0"
+        scale:
+          # use "hit-radius" value in x,y,z
+          x: 1.5
+          y: 1.5
+          z: 1.5
+```
