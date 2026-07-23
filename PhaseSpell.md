@@ -8,19 +8,8 @@ spell-class: ".instant.PhaseSpell"
 
 # Description:
 
-Allows the caster to teleport through phase-able blocks.
-- The spell relies on `range` to find the first block to phase through. It only skips `air` while looking for a block, meaning the caster could phase through passable blocks, such as plants, and cobweb.
-- The spell looks for an exit location, that is within `max-distance`. All blocks are phase-able, unless an explicit list of them is specified with `phasable-blocks`, or negated with `non-phasable-blocks`.
-- The exit location is only valid if the block and the block above is `air`.
+Targeted Spell. Phase through blocks.
 
-                        --------------- UPDATE ----------
-Allows the caster to teleport through phase-able blocks.
-- The spell relies on `range` to find the first block to phase through.
-  - It only skips `air` while looking for a block, meaning the caster could phase through passable blocks, such as plants, and cobweb.
-A  - If `ignore-transparent-blocks` is disabled, all [[Transparent]] blocks are ignored instead.
-- The spell looks for an exit location, that is within `max-distance`.
-  - All blocks are phase-able, unless an explicit list of them is specified with `phasable-blocks`, or negated with `non-phasable-blocks`.
-A - Enabling `phase-non-passable` makes all non-passable blocks phase-able, so you can filter phase-able blocks easier.
 
 
 # Configuration:
