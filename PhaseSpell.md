@@ -8,14 +8,24 @@ spell-class: ".instant.PhaseSpell"
 
 # Description:
 
-Targeted Spell. Phase through blocks.
+Allows the caster to teleport through phase-able blocks.
 
+
+## Mechanics:
+
+- The spell searches blocks along the player's line of sight.
+- Firstly, it searches for a block to "enter" through, by going through [`range`](Spell-Configuration#targeting-options) until it finds a block that isn't `air`.
+  - This means that a valid entry can be a passable block (without collision, like cobweb, plants, etc.), and the caster will phase past it.
+- Lastly, it searches for an "exit" location within `max-distance` (from original location), where the block and the block above are `air`. This means that:
+  - The spell assumes the caster's height is `> 1` and `<= 2`.
+  - Passable blocks are not valid exit locations.
+- It checks that all blocks the player will phase through are not in the `non-phasable-blocks` list. The `phasable-blocks` list restricts which blocks are phase-able, and if empty, all other blocks are.
+- Since the search begins at eye height of the caster, the exit location is at eye height, which matters most when phasing horizontally - the caster exits 1 block higher if at 0 pitch, and fall 1 block down.
 
 
 # Configuration:
 
-* Range depends on [general range options](Spell-Configuration#targeting-options).
-* **Since 4.0 Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|

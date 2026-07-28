@@ -19,6 +19,8 @@ spell-class: ".targeted.BlinkSpell"
 # Description:
 
 Teleports the caster to the [targeted block](Spell-Configuration#block-target).
+- If the bottom side of the block is targeted, `pass-through-ceiling` controls whether the caster is teleported above or below the ceiling. The two blocks above have to be passable to check if the caster fits in the space.
+- Otherwise, the spell will first check above the target block and then on the targeted side to see if the caster fits in the two blocks.
 
 
 
@@ -29,8 +31,8 @@ Teleports the caster to the [targeted block](Spell-Configuration#block-target).
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `str-cant-blink` | If the blink fails it will send this message. | [Rich Text](Expression#rich-text) | `"You can't blink there."` |
-| `pass-through-ceiling` | Defines whether or not to pass through ceilings or not. | Boolean | `false` |
+| `str-cant-blink` | If the Blink fails, it will send this message. | [Rich Text](Expression#rich-text) | `"You can't blink there."` |
+| `pass-through-ceiling` | Defines whether or not to pass through ceilings if the bottom side of the block is targeted. If `false`, the caster will teleport below the ceiling instead. | Boolean | `false` |
 
 
 
