@@ -45,7 +45,7 @@
 | <a id=ms-debug></a> |  |  |
 | `/ms debug [level]` | Toggle MagicSpells debug mode. Optionally provide a debug level. | `magicspells.command.debug` (OP) |
 | <a id=ms-magicxp></a> |  |  |
-| `/ms magicxp`<br/>Alias: `/magicxp` | Display your MagicXp. | `magicspells.command.magicxp` (OP) |
+| `/ms magicxp`<br/>Alias: `/magicxp` | Display your [[MagicXp]]. | `magicspells.command.magicxp` (OP) |
 | <a id=ms-cast-self></a> |  |  |
 | <code>/ms cast self \<spell\> [-p](#power-parameter) [spellArgs]</code><br/>Alias: `/cast` & `/c` | Cast a spell. | `magicspells.command.cast.self` (Everyone)<br>`magicspells.command.cast.self.helper` (OP) - to be able to cast helper spells |
 | <a id=ms-cast-as></a> |  |  |
