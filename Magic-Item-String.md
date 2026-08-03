@@ -34,13 +34,10 @@
 | `attributes` |  | [[Attributes]] | |
 | `lore` | Lore of the item. | [Formatted Text](Expression#formatted-text) List | `stone_sword{lore:["&aVery Strong", "&bStrong", Sword]}` |
 | `patterns` | A list of strings representing banner patterns - <code>[(pattern)](Registry#banner-patterns) [(color)](https://jasperlorelai.eu/paperdocs/-/org/bukkit/DyeColor.html)</code>. | String list | |
+| `block-data` | [Block States](https://minecraft.wiki/w/Block_states) key-value pairs, stored in square brackets list. | String | `stone_sword{block-data: [state_1=value, state_2=value, ...]}` |
 | `ignored-attributes` | Documented [here](Magic-Items#ignored-attributes). | String list | |
 | `blacklisted-attributes` | Documented [here](Magic-Items#blacklisted-attributes). | String list | |
-| `block-data` | [Block States](https://minecraft.wiki/w/Block_states) key-value pairs, stored in square brackets list. | String | `stone_sword{block-data: [state_1=value, state_2=value, ...]}` |
-| `strict-enchants` | **Since 4.0 Beta 13.** True by default. When false, enchantments other than those specified on the magic item no longer cause the match to fail. | Boolean | |
-| `strict-enchant-level` | **Since 4.0 Beta 13.** True by default. With false, items being matched require at least the level of enchantments specified on the magic item, rather than the exact level. | Boolean | |
-| `strict-durability` | **Since 4.0 Beta 13.** True by default. When false, the magic item requires at least the specified durability, instead of the same amount. | Boolean | |
-| `strict-block-data` | **Since 4.0 Beta 13.** True by default. When false, the magic item uses `BlockData#matches` instead of strict equality. | Boolean | |
+| Matching strictness options | Documented [here](Magic-Items#strictness). |  | |
 
 
 

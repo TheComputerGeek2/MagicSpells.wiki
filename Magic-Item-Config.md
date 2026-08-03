@@ -1,13 +1,12 @@
-# Mutual Configuration:
+# Matching Configuration:
+
+Available on all Magic Item formats.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `ignored-attributes` | As defined [here](Magic-Items#ignored-attributes). | List |  |
-| `blacklisted-attributes` | As defined [here](Magic-Items#blacklisted-attributes). | List |  |
-| `strict-enchants` | **Since 4.0 Beta 13.** When false, enchantments other than those specified on the magic item no longer cause the match to fail. | Boolean | `true` |
-| `strict-enchant-level` | **Since 4.0 Beta 13.** With false, items being matched require at least the level of enchantments specified on the magic item, rather than the exact level. | Boolean | `true` |
-| `strict-durability` | **Since 4.0 Beta 13.** When false, the magic item requires at least the specified durability, instead of exactly the same amount. | Boolean | `true` |
-| `strict-block-data` | **Since 4.0 Beta 13.** When false, the magic item uses `BlockData#matches` instead of strict equality. | Boolean | `true` |
+| `ignored-attributes` | Documented [here](Magic-Items#ignored-attributes). | String list | |
+| `blacklisted-attributes` | Documented [here](Magic-Items#blacklisted-attributes). | String list | |
+| Matching strictness options | Documented [here](Magic-Items#strictness). |  | |
 
 ```yml
 <option>:

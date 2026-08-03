@@ -25,11 +25,21 @@ magic-items:
 
 
 
-# Attributes:
+# Item Matching:
+
+The following section configures how item matching behaves for Magic Items in places such as [modifier conditions](Magic-Items#modifiers) and [passive triggers](Magic-Items#passive-triggers). Cast items don't rely on the following options - instead, their matching is [configured globally](General-Configuration#cast-item-configuration).
+
+Options that have been explicitly defined by you in the config (and in the case of lists, not empty) are used when comparing an item matches a Magic Item. If the item has an item component that differs from what is defined in an option, the item does not match the magic item.
+
+See:
+- [Ignored Attributes](#ignored-attributes)
+- [Blacklisted Attributes](#blacklisted-attributes)
+- [Strictness](#strictness)
+
 
 ## Ignored Attributes:
 
-Magic items can sometimes be used as item filters, such as in [modifier conditions](Magic-Items#modifiers) and [passive triggers](Magic-Items#passive-triggers). Options that have been explicitly defined (and in the case of lists, not empty) are used when comparing an item matches a magic item. If the item has an attribute that differs from what is defined in an option, the item does not match the magic item. Options listed in `ignored-attributes` are ignored in this comparison. For example, the following item would match any stone sword with 20 durability damage, ignoring any other attribute.
+Options listed in `ignored-attributes` are ignored in this comparison. For example, the following item would match any stone sword with 20 durability damage, ignoring any other attribute.
 ```yml
 magic-items:
     broken-sword:
@@ -65,6 +75,36 @@ magic-items:
             - name
             - lore
             - enchants
+```
+
+
+## Strictness:
+
+> [!NOTE]
+> > **Since 4.0 Beta 13.**
+
+When `true`, the item property must be strictly equal. When `false`, matching of these components is asymmetric - the target item must contain the Magic Item's properties, but any extra properties, components, or states are ignored on the target. For values, such as enchantment level or durability, the target item must have at least the value *this* Magic Item has, but the target may have more than that amount.
+
+| Option | Type | Default |
+|:------:|:----:|:-------:|
+| `strict-enchants` | Boolean | `true` |
+| `strict-enchant-level` | Boolean | `true` |
+| `strict-durability` | Boolean | `true` |
+| `strict-block-data` | Boolean | `true` |
+
+Example: If the target item has extra enchantments, or a higher `unbreaking` level, the match; pass for `item_1`, fail for `item_2`.
+```yml
+magic-items:
+    item_1:
+      type: paper
+      strict-enchant-level: false
+      strict-enchants: false
+      enchants:
+        - unbreaking 1
+    item_2:
+      type: paper
+      enchants:
+        - unbreaking 1
 ```
 
 
