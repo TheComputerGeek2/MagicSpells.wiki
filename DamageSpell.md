@@ -32,7 +32,7 @@ Damage spell, utilising Vanilla damage types to control aspects of how the damag
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
 | `damage` | Specifies the amount of damage to deal. | Double | `4` |
-| `damage-type` | Specifies which damage type to deal damage with. | [Damage Type](Registry#damage-type), the behaviour of which is determined by [Damage Type Tags](Registry#damage-type-tags) | `player_attack` for players, `mob_attack` for non-players, and `generic` for no caster. |
+| `damage-type` | Specifies which **damage type** to deal damage with. Its side effects are determined by what [damage type tag](Registry#damage-type-tags) it's in, which [you can edit with a data pack](Damage-Side-Effects). | [Damage Type](Registry#damage-type) | `player_attack` for players, `mob_attack` for non-players, and `generic` for no caster. |
 | `credit-caster` | Specifies if the damage should be credited to the caster. | Boolean | `true` |
 | `spell-damage-type` | Optional tag used in other spells. | String |  |
 
