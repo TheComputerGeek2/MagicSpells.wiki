@@ -160,7 +160,7 @@ lift:
 
 ## Passive Triggers:
 
-Certain [passive triggers](Passive-Spell#triggers) take magic items as arguments.
+Certain [passive triggers](PassiveSpell#triggers) take magic items as arguments.
 ```yml
 magic-items:
     heavy-sword:
