@@ -8,7 +8,8 @@ effect: entity
 
 # Description:
 
-This effect only works on the `projectile` effect position. The effect spawns an entity and teleports along the projectile's path.
+The effect spawns an entity and teleports along the projectile's path.
+**Before 4.0 Beta 13**, this effect only works on the `projectile` effect position. Since, it can be played on any effect location.
 
 
 
@@ -19,7 +20,7 @@ This effect only works on the `projectile` effect position. The effect spawns an
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `duration` | **Since 4.0 Beta 13.** Determine how long after the entity should be removed in server ticks. 0 means until the spell controlling the effect ends. | Integer | `0` |
+| `duration` | **Since 4.0 Beta 13.** Determine how long after the entity should be removed in server ticks. This option does nothing when the effect is being played by a `position: projectile` or in any case where a spell itself handles the entity's removal. | Integer | `0` |
 | `gravity` | Defines the entity's gravity state. | Boolean | `false` |
 
 
