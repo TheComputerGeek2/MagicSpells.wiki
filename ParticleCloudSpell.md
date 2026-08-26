@@ -37,6 +37,7 @@ Targeted Spell that creates a particle cloud at the target location, applying po
 | `radius` | Defines the radius of the cloud. | Float | `5` | `true` |
 | `radius-on-use` | Defines the amount the radius changes upon applying the effect. Normally negative. | Float | `0` | `true` |
 | `radius-per-tick` | Defines the amount the radius changes per tick. Normally negative. | Float | `0` | `true` |
+| `remove-cloud` | **Since 4.0 Beta 19.** Allows you to remove spawned clouds during plugin reload. | Boolean | `false` | `false` |
 | `use-gravity` | Defines whether the cloud should respect gravity. | Boolean | `false` | `true` |
 | `can-target-entities` | Defines whether the spell should only spawn on a targeted entity. This is checked before `can-target-location`. | Boolean | `true` | `true` |
 | `can-target-location` | Defines whether this spell should only spawn on a [targeted location](Spell-Configuration#block-target). This is checked after `can-target-entities`. | Boolean | `true` | `true` |

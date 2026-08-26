@@ -26,6 +26,10 @@
 - Spell files (files named `spell*.yml`) can now recursively be stored in spell folders (named `spells*`), not just on the first level - applies to spell folders too.
 - `TimeSpell` can now target players when cast as a sub-spell.
 - Removed the default `TimeSpell` message for `str-announce` for convenience.
+- `ReflectSpell` now properly inverts the caster-target relationship for "redirected" targeted spells.
+- `ReflectSpell` can now additionally redirect `BeamSpell`, `BlockBeamSpell`, `ProjectileSpell`, `HomingProjectileSpell`, `ItemProjectileSpell`, and `ParticleProjectileSpell`.
+- Applied many performance optimisations regarding EffectLib parameter caching and the placement of permission checks.
+- `ParticleCloudSpell` now calls spell target events. The application of potion effects can now be prevented by no magic zones, `target-modifiers`, etc.
 
 
 
@@ -159,6 +163,7 @@
       ```yml
       prevent-overwrite: "!#replaceable && (light && bedrock && barrier)"`
       ```
+    - Added `transformations`, a section list of [affine transformations](https://github.com/TheComputerGeek2/MagicSpells/wiki/PasteSpell#transformation) applied before pasting, such as `translation`, `rotation`, or `inverse`.
 
 - Added `.instant.WeatherSpell`:
     - `rain` and `thunder` - Boolean values, unset by default.
@@ -170,11 +175,14 @@
 - Added options to configure the `26.2` geyser particles:
     - To the `particles` spell effect and the `ParticleCloudSpell`: Under a `geyser` section, you can use `water-blocks` (Integer) and `burst-impulse` (Float).
     - To the `effectlib` effects: `geyserWaterBlocks` (Integer) and `geyserBurstImpulse` (Float).
+- Added `remove-cloud` to `ParticleCloudSpell`, a boolean option, defaulting to `false`. This allows you to remove spawned clouds during plugin reload.
 - Added [`.targeted.PathfindToSpell`](http://github.com/TheComputerGeek2/MagicSpells/wiki/PathfindToSpell), a targeted entity spell, which prompts a Mob entity to pathfind and move to a position in the entity's world.
 - Added [`.targeted.SaveLocationSpell`](http://github.com/TheComputerGeek2/MagicSpells/wiki/SaveLocationSpell), a targeted location spell, which stores the location properties in optional variables.
 - Added [`.instant.DialogSpell`](https://github.com/TheComputerGeek2/MagicSpells/wiki/DialogSpell) capable of configuring and opening [vanilla dialog menus](https://minecraft.wiki/w/Dialog) for players.
 - Added `.targeted.CloseDialogSpell`, which closes a dialog and returns the target to the previous non-dialog or game menu screen.
 - Added [`.instant.AnvilInputSpell`](https://github.com/TheComputerGeek2/MagicSpells/wiki/AnvilInputSpell), which opens an anvil view for a player, then awaits for the user to submit input.
+- Added [`.instant.CommandStorageSpell`](https://github.com/TheComputerGeek2/MagicSpells/wiki/AnvilInputSpell), which
+- Added `potion-color` (Color) to `HomingProjectileSpell` and `ProjectileSpell` to configure the thrown potion color of `thrownpotion`, `splashpotion`, and `lingeringpotion` projectile types.
 
 
 
@@ -188,3 +196,5 @@
 - The `attributedefault` modifier condition now properly checks against the default attributes of the target entity type, not the server's default attributes.
 - Fixed an issue with `ParticleCloudSpell` failing when the `trail` and `vibration` particles were used. `trail` now has new options to configure the particle appearance. The way `vibration` plays in the particle cloud makes less sense to be available in the spell, so the spell plays the default potion particles instead.
 - Fixed an issue where once all `charges` were depleted, you had to wait for the full cooldown because the true cooldown was set. Instead, the spell will only be "considered" on cooldown until the next recharge, while all charges are depleted.
+- Fixed a possible `ConcurrentModificationException` thrown by the `BuffSpell` start/end monitor.
+- Fixed an issue that caused `PassiveSpell` trigger priority configuration to not be functional since it was introduced (e.g. `dismount_highestpriority` in string triggers, or `priority` in the section type).

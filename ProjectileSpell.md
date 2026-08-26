@@ -65,7 +65,8 @@ Projectile Spell that shoots a normal entity projectile.
 | `spell-on-hit-entity-location` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile hits an entity, firing at the location the projectile hits the entity. For example, if the projectile hits the head of a zombie, the spell provided will be cast at the zombie's head. Must be a targeted spell that can hit the ground. | String |  | `false` |
 | `spell-on-modifier-fail` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile's modifier list fails. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires `projectile-modifiers`) | String |  | `false` |
 | `spell-after-duration` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile reaches its `max-duration`. Must be a targeted spell that can hit the ground, depending on how the options above are set up. | String |  | `false` |
-| `arrow-color` | **Since 4.0 Beta 14.** Color of potion particles as if the error was tipped. | [Color](Other-Data-Types#color) |  | `true` |
+| `arrow-color` | **Since 4.0 Beta 14.** Color of potion particles as if the arrow was tipped. | [Color](Other-Data-Types#color) |  | `true` |
+| `potion-color` | **Since 4.0 Beta 19.** Color of the thrown potion by the `thrownpotion`, `splashpotion`, and `lingeringpotion` projectile types. | [Color](Other-Data-Types#color) |  | `true` |
 | `projectile-modifiers` | [[Modifiers]] for the projectile. If the modifier checks won't pass, the projectile will stop flying. | String List |  | `false` |
 
 

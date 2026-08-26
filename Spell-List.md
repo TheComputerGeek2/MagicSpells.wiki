@@ -58,6 +58,7 @@
 * [`BeamSpell`](BeamSpell)
 * [`BlockBeamSpell`](BlockBeamSpell)
 * [`CastAtMarkSpell`](CastAtMarkSpell)
+* [`CommandStorageSpell`](CommandStorageSpell)
 * [`ConfusionSpell`](ConfusionSpell)
 * [`ConjureBookSpell`](ConjureBookSpell)
 * [`ConjureFireworkSpell`](ConjureFireworkSpell)

@@ -63,7 +63,7 @@ darkcloak:
         - lightlevel <7 required
 ```
 
-An event priority can be appended to your listener's name, separated by an `_` (e.g. `dismount_highestpriority`). This will let your server know in which order of priority to handle all event listeners (not just Passive spells, but events from other sources too).
+Functional **since 4.0 Beta 19**. An event priority can be appended to your listener's name, separated by an `_` (e.g. `dismount_highestpriority`). This will let your server know in which order of priority to handle all event listeners.
 
 | Priority | Description |
 |:---------|:------------|
@@ -80,7 +80,7 @@ An event priority can be appended to your listener's name, separated by an `_` (
 | Option | Description | Type | Default |
 |:------:|:------------|:----:|:-------:|
 | `trigger` | Trigger name. | [Trigger](#triggers) |  |
-| `priority` | Priority in execution. | [Event Priority](https://jasperlorelai.eu/paperdocs/-/org/bukkit/event/EventPriority.html) | `normal` |
+| `priority` | Priority in execution. Functional **since 4.0 Beta 19**. | [Event Priority](https://jasperlorelai.eu/paperdocs/-/org/bukkit/event/EventPriority.html) | `normal` |
 | .  .  . | Per-trigger options. |  |  |
 
 ```yml

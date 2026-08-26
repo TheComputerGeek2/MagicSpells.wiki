@@ -15,8 +15,12 @@ This spell can be cast by/on all living entities.
 # Description:
 
 A buff spell that allows the entity to reflect spells in two different ways:
-- Whenever an entity targets another target with a spell, the caster of that spell will be set to be the new target of the spell, and they will target themselves.
-- Whenever a [`HomingMissileSpell`](HomingMissileSpell) or [`VolleySpell`](VolleySpell) is about to target an entity with Reflect active (and the projectile is listed in `delayed-reflection-spells`), the caster-target relationship will be reversed, and the projectile will be redirected.
+- Whenever an entity targets another target with a spell:
+  - **Before 4.0 Beta 19**, the caster of that spell will be set to be the new target of the spell, and they will target themselves.
+  - **Since 4.0 Beta 19**, the caster-target relationship will be reversed for the targeted spell.
+- Whenever **specific** projectile-like spells are about to target an entity that has `ReflectSpell` active (and the projectile is listed in `delayed-reflection-spells`), the caster-target relationship will be reversed, and the projectile will be redirected. The certain projectile spells this applies to:
+  - **Before 4.0 Beta 19**: [`HomingMissileSpell`](HomingMissileSpell) and [`VolleySpell`](VolleySpell).
+  - **Since 4.0 Beta 19**: [`BeamSpell`](BeamSpell), [`BlockBeamSpell`](BlockBeamSpell), [`ProjectileSpell`](ProjectileSpell), [`HomingMissileSpell`](HomingMissileSpell), [`HomingProjectileSpell`](HomingProjectileSpell), [`ItemProjectileSpell`](ItemProjectileSpell), [`ParticleProjectileSpell`](ParticleProjectileSpell), and [`VolleySpell`](VolleySpell).
 
 
 

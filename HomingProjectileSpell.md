@@ -38,7 +38,8 @@ A targeted spell that shoots a homing missile made of a projectile.
 | Option | Description | Type | Default | Supported expressions |
 |:-------|:------------|:----:|:-------:|:---------------------:|
 | `projectile-type` | The [type of projectile](Other-Data-Types#projectile-types). | String | `"arrow"` | `true` |
-| `arrow-color` | **Since 4.0 Beta 14.** Color of potion particles as if the error was tipped. | [Color](Other-Data-Types#color) |  | `true` |
+| `arrow-color` | **Since 4.0 Beta 14.** Color of potion particles as if the arrow was tipped. | [Color](Other-Data-Types#color) |  | `true` |
+| `potion-color` | **Since 4.0 Beta 19.** Color of the thrown potion by the `thrownpotion`, `splashpotion`, and `lingeringpotion` projectile types. | [Color](Other-Data-Types#color) |  | `true` |
 | `relative-offset` | Relative offset applied at the start location. | [Vector](Other-Data-Types#vector) | `"0.5,0.5,0"` | `true` |
 | `target-relative-offset` | Relative offset applied at the target location. | [Vector](Other-Data-Types#vector) | `"0.5,0.5,0"` | `true` |
 | `tick-interval` | Defines (in server ticks) how often the missile ticks to check modifiers, check hitboxes, play effects, etc. | Integer | `1` | `true` |

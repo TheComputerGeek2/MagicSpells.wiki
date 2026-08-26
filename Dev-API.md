@@ -19,13 +19,16 @@ MagicSpells uses [JitPack](https://jitpack.io/) as its repository service. You c
 
 ## Gradle:
 
-```gradle
+```groovy
 repositories {
     maven {url "https://jitpack.io"}
 }
 
 dependencies {
-    implementation("com.github.TheComputerGeek2.MagicSpells:core:main-SNAPSHOT") {transitive = false}
+    // Before 4.0 Beta 19:
+    compileOnly("com.github.TheComputerGeek2.MagicSpells:core:main-SNAPSHOT") {transitive = false}
+    // Since 4.0 Beta 19:
+    compileOnly("com.github.TheComputerGeek2.MagicSpells:core:main-SNAPSHOT")
 }
 ```
 
