@@ -64,3 +64,16 @@ replace:
     replace-with:
         - stone
 ```
+
+Place a single block:
+```yml
+replace_single:
+    spell-class: ".targeted.ReplaceSpell"
+    point-blank: true
+    duration: 60
+    radius-up: 0
+    radius-down: 0
+    radius-horiz: 0
+    replace-blocks: [all]
+    replace-with: [stone]
+```
