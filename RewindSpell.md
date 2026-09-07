@@ -42,7 +42,7 @@ A targeted spell that rewinds the targeted entity in time after a set delay.
 | `delayed-effect-interval` | Interval between playing `delayed` effects. Note that this interval is every `rewind-interval * delayed-effect-interval` ticks. | Integer | `5` | `true` |
 | `rewind-mana` | Should the spell rewind mana? | Boolean | `false` | `true` |
 | `rewind-health` | Should the spell rewind health? | Boolean | `true` | `true` |
-| `allow-force-rewind` | Is the caster allowed to rewind himself faster? | Boolean | `true` | `true` |
+| `allow-force-rewind` | If the spell is cast while an instance of the spell is active, the spell will force a rewind. If you need to rewind multiple entities at once, switch this off. | Boolean | `true` | `true` |
 | `spell-on-rewind` | [Sub-spell](Spell-chaining#sub-spells) to cast once the rewind begins. | String |  | `false` |
 
 
