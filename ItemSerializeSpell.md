@@ -28,8 +28,7 @@ Spell serialises the handheld item into different supported [ItemStack object fo
 ```yml
 item-serialise:
     spell-class: ".command.ItemSerializeSpell"
-    always-granted: true
-    incantations: ["/serialise","/serialize"]
     indentation: 2
+    serializer-key: external::vanilla
     str-cast-self: "Item serialised."
 ```
