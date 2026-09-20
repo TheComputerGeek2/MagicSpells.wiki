@@ -26,8 +26,8 @@ This spell changes the time of the world the caster is in. Spell Power does not 
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| **Before 4.0 Beta 19:**</br>`time-to-set`</br></br>**Since 4.0 Beta 19:**</br>`time` **as an alternative** | This is a number from `0` to `24000`. Some approximate values are: `0` is dawn, `6000` is noon, `12000` is dusk, and `18000` is midnight. | Integer | `0` |
-| `str-announce` | The message to send to all players in the world when the time is changed. | [Rich Text](Expression#rich-text) | **Before 4.0 Beta 19**</br>`"The sun suddenly appears in the sky."`</br></br>**Since 4.0 Beta 19**</br>`""` |
+| **Before 4.0 Beta 19:**<br/>`time-to-set`<br/><br/>**Since 4.0 Beta 19:**<br/>`time` **as an alternative** | This is a number from `0` to `24000`. Some approximate values are: `0` is dawn, `6000` is noon, `12000` is dusk, and `18000` is midnight. | Integer | `0` |
+| `str-announce` | The message to send to all players in the world when the time is changed. | [Rich Text](Expression#rich-text) | **Before 4.0 Beta 19**<br/>`"The sun suddenly appears in the sky."`<br/><br/>**Since 4.0 Beta 19**<br/>`""` |
 | `add-time` | **Since 4.0 Beta 19.** | Boolean | `false` |
 | `set-player-time` | **Since 4.0 Beta 19.** To reset player time, and sync it with world time, use `time: 0` with this enabled. | Boolean | `false` |
 

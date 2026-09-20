@@ -20,4 +20,4 @@ Displays the vanilla item cooldown (like the ender pearl cooldown).
 |:-------|:------------|:----:|:-------:|
 | `duration` | In server ticks. | Integer | `20` |
 | `key` | Namespaced key referring to all items with the cooldown group of the same key. This option takes precedence over `item`. | [Namespaced Key](https://minecraft.wiki/w/Resource_location) |  |
-| `item` |  | **Before 4.0 Beta 19:**</br>[Material type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html)</br></br>**Since 4.0 Beta 19:**</br>[[Magic Item String]] | `"stone"` |
+| `item` |  | **Before 4.0 Beta 19:**<br/>[Material type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html)<br/><br/>**Since 4.0 Beta 19:**<br/>[[Magic Item String]] | `"stone"` |

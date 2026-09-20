@@ -422,7 +422,7 @@ Use these options in the `armor-stand` section. They are supported in the base s
 |:-------|:------------|
 | `weathering-state` | [WeatheringCopperState](https://jasperlorelai.eu/paperdocs/-/io/papermc/paper/world/WeatheringCopperState.html) |
 | `golem-state` | [Copper Golem State](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/CopperGolem.State.html) |
-| `oxidizing` | Can be:</br>- `unset` - oxidation happens naturally</br>- `waxed` - oxidation is disabled</br>- **Long** number of ticks until the next weathering state |
+| `oxidizing` | Can be:<br/>- `unset` - oxidation happens naturally<br/>- `waxed` - oxidation is disabled<br/>- **Long** number of ticks until the next weathering state |
 </details>
 
 
