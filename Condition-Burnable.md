@@ -29,6 +29,6 @@ Passes if this block is a block that fire can destroy.
 
 
 
-## [Section Format](Modifiers#section-format-condition
+## [Section Format](Modifiers#section-format-condition) Options:
 
 (Unsupported for now.)

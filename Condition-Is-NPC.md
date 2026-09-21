@@ -26,6 +26,6 @@ Passes if the target has the "NPC" metadata string (NPCs from the Citizens plugi
 
 
 
-## [Section Format](Modifiers#section-format-condition
+## [Section Format](Modifiers#section-format-condition) Options:
 
 (Unsupported for now.)

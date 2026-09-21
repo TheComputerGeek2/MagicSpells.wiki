@@ -26,6 +26,6 @@ Passes if the entity or location has no blocks above it.
 
 
 
-## [Section Format](Modifiers#section-format-condition
+## [Section Format](Modifiers#section-format-condition) Options:
 
 (Unsupported for now.)

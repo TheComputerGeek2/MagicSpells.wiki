@@ -29,6 +29,6 @@ Passes if the checked entity is sleeping.
 
 
 
-## [Section Format](Modifiers#section-format-condition
+## [Section Format](Modifiers#section-format-condition) Options:
 
 (Unsupported for now.)

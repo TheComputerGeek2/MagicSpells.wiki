@@ -29,6 +29,6 @@ Passes for blocks if it has no colliding parts that would prevent players from m
 
 
 
-## [Section Format](Modifiers#section-format-condition
+## [Section Format](Modifiers#section-format-condition) Options:
 
 (Unsupported for now.)

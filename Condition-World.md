@@ -26,6 +26,6 @@ Passes if the entity or targeted location is in the world specified.
 
 
 
-## [Section Format](Modifiers#section-format-condition
+## [Section Format](Modifiers#section-format-condition) Options:
 
 (Unsupported for now.)

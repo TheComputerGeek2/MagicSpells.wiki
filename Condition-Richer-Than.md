@@ -26,6 +26,6 @@ Passes if the player is richer than the targeted player.
 
 
 
-## [Section Format](Modifiers#section-format-condition
+## [Section Format](Modifiers#section-format-condition) Options:
 
 (Unsupported for now.)

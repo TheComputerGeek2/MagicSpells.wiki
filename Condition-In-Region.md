@@ -26,6 +26,6 @@ Passes if the entity is inside the WorldGuard region specified.
 
 
 
-## [Section Format](Modifiers#section-format-condition
+## [Section Format](Modifiers#section-format-condition) Options:
 
 (Unsupported for now.)

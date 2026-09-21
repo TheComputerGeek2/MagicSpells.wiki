@@ -26,6 +26,6 @@ Passes if the entity is gliding (elytra flight can be enabled without them being
 
 
 
-## [Section Format](Modifiers#section-format-condition
+## [Section Format](Modifiers#section-format-condition) Options:
 
 (Unsupported for now.)

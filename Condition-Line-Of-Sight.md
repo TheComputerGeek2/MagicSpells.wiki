@@ -29,6 +29,6 @@ Checks if the caster has a line of sight towards the target.
 
 
 
-## [Section Format](Modifiers#section-format-condition
+## [Section Format](Modifiers#section-format-condition) Options:
 
 (Unsupported for now.)

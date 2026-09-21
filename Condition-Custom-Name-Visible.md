@@ -26,6 +26,6 @@ Passes if the entity's custom name is visible.
 
 
 
-## [Section Format](Modifiers#section-format-condition
+## [Section Format](Modifiers#section-format-condition) Options:
 
 (Unsupported for now.)

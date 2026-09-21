@@ -26,6 +26,6 @@ Passes if the player has the permission specified. This passes anyway if they ha
 
 
 
-## [Section Format](Modifiers#section-format-condition
+## [Section Format](Modifiers#section-format-condition) Options:
 
 (Unsupported for now.)

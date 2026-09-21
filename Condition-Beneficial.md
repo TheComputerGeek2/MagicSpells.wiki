@@ -26,6 +26,6 @@ Passes if the spell was marked as a `beneficial` spell.
 
 
 
-## [Section Format](Modifiers#section-format-condition
+## [Section Format](Modifiers#section-format-condition) Options:
 
 (Unsupported for now.)

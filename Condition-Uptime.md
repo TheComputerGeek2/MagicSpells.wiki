@@ -26,6 +26,6 @@ Passes if the time in seconds since the server started is greater than the amoun
 
 
 
-## [Section Format](Modifiers#section-format-condition
+## [Section Format](Modifiers#section-format-condition) Options:
 
 (Unsupported for now.)

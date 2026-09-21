@@ -26,6 +26,6 @@ Passes if the weather is currently thunder at the entity's location or the targe
 
 
 
-## [Section Format](Modifiers#section-format-condition
+## [Section Format](Modifiers#section-format-condition) Options:
 
 (Unsupported for now.)

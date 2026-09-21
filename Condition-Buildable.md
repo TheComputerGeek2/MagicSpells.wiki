@@ -29,6 +29,6 @@ Passes if this block is solid. Determined by Minecraft, typically a block a play
 
 
 
-## [Section Format](Modifiers#section-format-condition
+## [Section Format](Modifiers#section-format-condition) Options:
 
 (Unsupported for now.)
