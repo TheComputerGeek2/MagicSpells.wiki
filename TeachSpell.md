@@ -24,7 +24,7 @@ This spell teaches the passed player the passed spell. You can pass the player a
 | `str-no-target` |  | [Rich Text](Expression#rich-text) | `"No such player."` |
 | `str-cant-teach` |  | [Rich Text](Expression#rich-text) | `"You can't teach that spell."` |
 | `str-cant-learn` |  | [Rich Text](Expression#rich-text) | `"That person cannot learn that spell."` |
-| `str-cast-target` |  | [Rich Text](Expression#rich-text) | `"%a has taught you the %s spell."` |
+| `str-cast-target` | Sent to the target if `str-on-teach` is `null`, which it is by default. | [Rich Text](Expression#rich-text) | `"%a has taught you the %s spell."` |
 | `str-already-known` |  | [Rich Text](Expression#rich-text) | `"That person already knows that spell."` |
 
 
