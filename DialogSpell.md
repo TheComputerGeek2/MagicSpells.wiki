@@ -88,7 +88,7 @@ body:
 
 | Option | Description | Type | Default | Required | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------:|:--------------------:|
-| `item` |  | [[Magic Item String]] |  | `true` | `false` |
+| `item` |  | [Vanilla item format](https://minecraft.wiki/w/Argument_types#item_stack) or [[Magic Item String]] |  | `true` | `false` |
 | `description` |  | [Plain Message](#plain-message) |  | `false` |  |
 | `show-decorations` | Defines whether the item count and damage count are rendered. | Boolean | `true` | `false` | `true` |
 | `show-tooltip` |  | Boolean | `true` | `false` | `true` |
@@ -259,15 +259,15 @@ Two action buttons in the footer. By default, the exit action is the same as the
 
 | Option | Type | Required |
 |:-------|:----:|:--------:|
-| `yes` | [Action Button](#action-button) | `true` |
-| `no` | [Action Button](#action-button) | `true` |
+| `button-yes` | [Action Button](#action-button) | `true` |
+| `button-no` | [Action Button](#action-button) | `true` |
 
 ```yml
 dialog-type:
   type: confirmation
-  yes:
+  button-yes:
     # ...
-  no:
+  button-no:
     # ...
 ```
 
@@ -302,7 +302,7 @@ A dialog with multiple scrollable action buttons.
 
 | Option | Description | Type | Default | Required | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------:|:--------------------:|
-| `actions` | Cannot be empty. | List of [Action Buttons](#action-button) |  | `true` |  |
+| `actions` | Cannot be empty. | List of [Action Buttons](#action-button) including an optional `modifiers` ([[Modifiers]]) list to control if the buttons appear. |  | `true` |  |
 | `exit` |  | [Action Button](#action-button) |  | `false` |  |
 | `columns` | Must be `> 0`. | Integer | `2` | `false` | `true` |
 
@@ -496,7 +496,7 @@ click:
 | Option | Description | Type | Required | Supports expressions |
 |:-------|:------------|:----:|:--------:|:--------------------:|
 | `spell` |  | [Sub-spell](Spell-chaining#sub-spells) | `true` | `true` |
-| `variables` | With this option, you can map values from user `inputs` to be stored in MS [[Variables]]. This is an optional list of `key` strings and `variable` variable names. The `key` must refer to a `key` from `inputs`. Bool and numeric `inputs` will resolve into `"true"`/`"false"` for string variable types, otherwise to a numeric output for numeric variable types (bool only to `0`/`1`). Textual `inputs` will only resolve into string values for string variables. | String List | `false` | `true` |
+| `variables` | With this option, you can map values from user `inputs` to be stored in MS [[Variables]]. This is an optional list of `key` strings and `variable` variable names. The `key` must refer to a `key` from `inputs`. Note that for numeric MS variables, bool input values will resolve into `0`/`1`, while text inputs will attempt to be parsed, but otherwise will return `0`. | String List | `false` | `true` |
 
 ```yml
 type: custom_click
