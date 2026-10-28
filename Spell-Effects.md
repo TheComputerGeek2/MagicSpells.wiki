@@ -61,6 +61,8 @@ For a spell effect to load successfully, it needs to have at least a defined [`p
 | `forward-offset` | Same as above, but for the X-axis. | Double | `0` | `true` |
 | `offset` | Vector offset instead of the above properties. | [Vector](Other-Data-Types#vector) | `"0,0,0"` | `true` |
 | `relative-offset` | Same as above, but it's relative. | [Vector](Other-Data-Types#vector) | `"0,0,0"` | `true` |
+| `yaw` | **Since 4.0 Beta 15.** | [Angle](Other-Data-Types#angle) | `~0` | `true` |
+| `pitch` | **Since 4.0 Beta 15.** | [Angle](Other-Data-Types#angle) | `~0` | `true` |
 | `modifiers` | [[Modifiers]] which determine whether the spell effect should be played or not. |  |  | `false` |
 | `caster-modifiers` | Same as above, but it exclusively checks against the caster of the spell. |  |  | `false` |
 | `target-modifiers` | Same as above, but it exclusively checks against the target of the spell. |  |  | `false` |
