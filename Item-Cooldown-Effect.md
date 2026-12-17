@@ -19,5 +19,5 @@ Displays the vanilla item cooldown (like the Ender Pearl cooldown).
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
 | `duration` | In server ticks. | Integer | `20` |
-| `key` | Namespaced key referring to all items with the cooldown group of the same key. This option takes precedence over `item`. | [Namespaced Key](https://minecraft.wiki/w/Resource_location) |  |
-| `item` | For items, the effect uses the item's "cooldown group" key under its `use_cooldown` item component. If the cooldown group is unspecified, the item cooldown applies to all items of the same material. | **Before 4.0 Beta 19:** [Material type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html)<br/><br/>**Since 4.0 Beta 19:** [[Magic Item String]] | `"stone"` |
+| `key` | **Since 4.0 Beta 19.** Namespaced key referring to all items with the "cooldown group" of the same key found under its `use_cooldown` item component. This option takes precedence over `item`. | [Namespaced Key](https://minecraft.wiki/w/Resource_location) |  |
+| `item` | The cooldown applies to all items of the specified material. | [Material](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html) | `"stone"` |
